@@ -633,3 +633,189 @@ L4_n5000 0.80 0.115299      0.028      0.027     0.029  0.030  0.042  0.049  0.0
          0.90 0.162620      0.045      0.042     0.042  0.045  0.052  0.062  0.058
          0.95 0.191694      0.062      0.060     0.063  0.067  0.076  0.072  0.088
 
+# 12. Best method at 0.99 and at 0.9999 (all methods), oracle run and main run
+
+oracle run: best method differs between 0.99 and 0.9999 in 23 of 48 settings; gbex best at one of the two in 16
+gbex best: 13 settings at 0.99, 19 at 0.9999, 8 the same; gained (best at 0.9999, not at 0.99) 11, lost 5
+gained: E2_n5000 (from EGAM), E3_rho1_n5000 (from ERF), L2_n5000 (from Rel.-exc.), L3_n5000 (from Rel.-exc.), L4_n5000 (from Rel.-exc.), base_n5000 (from GPD reg.), ncurve_E2_n10000 (from EGAM), ncurve_E2_n2000 (from EGAM), shape_d01_n10000 (from EGAM), shape_d02_n10000 (from EGAM), shape_d02_n5000 (from EGAM)
+lost: E3_S01_n5000 (to Semi-cond), E3_S02_n5000 (to Semi-cond), E3_S08_n1000 (to QRF), E3_S08_n5000 (to EQRN), tail_frechet_n5000 (to EGAM)
+transitions (row: best at 0.99, column: best at 0.9999):
+0.9999     EGAM  EQRN  GBEX  GPD reg.  QRF  Semi-cond  Uncond
+0.99                                                         
+EGAM          0     0     6         1    0          0       0
+ERF           0     0     1         2    1          0       2
+GBEX          1     1     0         0    1          2       0
+GPD reg.      1     0     1         0    0          0       0
+Rel.-exc.     0     0     3         0    0          0       0
+
+main run: best method differs between 0.99 and 0.9999 in 31 of 48 settings; gbex best at one of the two in 19
+gbex best: 15 settings at 0.99, 16 at 0.9999, 6 the same; gained (best at 0.9999, not at 0.99) 10, lost 9
+gained: E2_n5000 (from EGAM), E3_rho1_n5000 (from QRF), L2_n5000 (from GPD reg.), dim_p100_n5000 (from QRF), gn1_n5000 (from EGAM), ncurve_E2_n10000 (from EGAM), ncurve_E2_n2000 (from EGAM), shape_d01_n10000 (from EGAM), shape_d02_n10000 (from EGAM), shape_d02_n5000 (from EGAM)
+lost: E3_S01_n5000 (to Semi-cond), E3_S02_n1000 (to Uncond), E3_S02_n5000 (to Semi-cond), E3_S08_n1000 (to QRF), E3_S08_n5000 (to EQRN), L4_n1000 (to GPD reg.), gn3_n5000 (to EGAM), tail_frechet_n5000 (to EGAM), tail_normal_n5000 (to EQRN)
+transitions (row: best at 0.99, column: best at 0.9999):
+0.9999    EGAM  EQRN  GBEX  GPD reg.  QRF  Rel.-exc.  Semi-cond  Uncond
+0.99                                                                   
+EGAM         0     0     7         1    0          3          0       0
+ERF          0     0     0         1    2          2          0       1
+GBEX         2     2     0         1    1          0          2       1
+GPD reg.     0     0     1         0    0          1          0       0
+QRF          1     0     2         0    0          0          0       0
+
+best method at 0.9999 the same in the two runs (number of settings):
+                sum  count
+group                     
+location-scale   29     31
+scale             8     17
+
+# 13. Estimate at 0.9999 below the true quantile (Student-t settings with a constant shape)
+
+oracle run: share of the test points (mean over the replications), summarised over the settings:
+           median   min   max  count
+method                              
+Semi-cond    0.33  0.04  0.98     33
+Rel.-exc.    0.24  0.02  0.98     33
+GPD reg.     0.81  0.12  0.95     33
+EGAM         0.91  0.20  0.98     29
+GBEX         0.60  0.22  0.98     33
+ERF          0.47  0.18  0.92     33
+EQRN         0.72  0.44  0.87     33
+oracle run: pooled median of Q-hat / Q - 1 over the test points and replications:
+method     EGAM   EQRN    ERF   GBEX  GPD reg.  Rel.-exc.  Semi-cond
+setting                                                             
+L1_n5000 -0.211 -0.221 -0.180 -0.181    -0.196     -0.167     -0.167
+L2_n5000 -0.212 -0.215 -0.037 -0.049    -0.200     -0.177      0.202
+L3_n5000 -0.218 -0.210 -0.042 -0.049    -0.206     -0.180      0.221
+L4_n5000 -0.209 -0.180 -0.009 -0.018    -0.197     -0.170      0.319
+E2_n5000 -0.217 -0.161  0.065 -0.055    -0.140      0.781      0.206
+E3_n5000 -0.085 -0.136  0.116  0.034    -0.008      0.760      0.405
+
+main run: share of the test points (mean over the replications), summarised over the settings:
+           median   min   max  count
+method                              
+Semi-cond    0.32  0.03  0.98     33
+Rel.-exc.    0.36  0.02  0.91     33
+GPD reg.     0.74  0.12  0.95     33
+EGAM         0.88  0.21  0.98     29
+GBEX         0.61  0.23  0.98     33
+ERF          0.44  0.20  0.93     33
+EQRN         0.69  0.46  0.85     33
+main run: pooled median of Q-hat / Q - 1 over the test points and replications:
+method     EGAM   EQRN    ERF   GBEX  GPD reg.  Rel.-exc.  Semi-cond
+setting                                                             
+L1_n5000 -0.215 -0.216 -0.188 -0.191    -0.200     -0.162     -0.177
+L2_n5000 -0.218 -0.192 -0.023 -0.054    -0.205     -0.133      0.212
+L3_n5000 -0.233 -0.131  0.013 -0.065    -0.131     -0.090      0.246
+L4_n5000 -0.162 -0.143 -0.005  0.017    -0.129     -0.074      0.389
+E2_n5000 -0.215 -0.154  0.068 -0.063    -0.136      0.526      0.215
+E3_n5000 -0.078 -0.144  0.116  0.034     0.006      0.576      0.425
+
+# 14. Change R = (gbex / other method at 0.9999) / (gbex / other method at 0.99)
+groups: scale varies, evgam can represent it: base_n5000, step_p10_n2000, pe2_n5000, pe3_n5000, gn1_n5000, gn2_n5000, gn3_n5000, L2_n1000, L2_n5000, L3_n1000, L3_n5000, L4_n1000, L4_n5000, E2_n1000, E2_n5000, ncurve_E2_n2000, ncurve_E2_n10000, shape_d01_n1000, shape_d01_n5000, shape_d01_n10000, shape_d02_n1000, shape_d02_n5000, shape_d02_n10000; scale varies, evgam cannot represent it: E3_S01_n1000, E3_S01_n5000, E3_S02_n1000, E3_S02_n5000, E3_n1000, E3_n5000, E3_S08_n1000, E3_S08_n5000, E3_rho1_n1000, E3_rho1_n5000, dim_p30_n5000, dim_d6_n5000, ncurve_E3_n2000, ncurve_E3_n10000; constant scale (L1, E1): L1_n1000, L1_n5000, E1_n1000, E1_n5000; Frechet or normal noise: gp_frechet_n2000, tail_frechet_n5000, tail_normal_n5000
+
+oracle run, gbex against EGAM: R < 1 in 21 of 44 settings (without a group: [])
+                                         settings  median_R  gains  median_growth_other  median_growth_gbex
+group                                                                                                      
+constant scale (L1, E1)                         4      1.82      0                 2.40                4.42
+scale varies, evgam can represent it           23      0.77     21                 2.99                2.23
+scale varies, evgam cannot represent it        14      1.18      0                 1.39                1.65
+Frechet or normal noise                         3      1.52      0                 1.98                3.02
+
+oracle run, gbex against GPD reg.: R < 1 in 17 of 44 settings (without a group: [])
+                                         settings  median_R  gains  median_growth_other  median_growth_gbex
+group                                                                                                      
+constant scale (L1, E1)                         4      1.79      0                 2.41                4.42
+scale varies, evgam can represent it           23      0.86     16                 2.62                2.23
+scale varies, evgam cannot represent it        14      1.21      1                 1.44                1.65
+Frechet or normal noise                         3      1.37      0                 2.20                3.02
+
+main run, gbex against EGAM: R < 1 in 19 of 44 settings (without a group: [])
+                                         settings  median_R  gains  median_growth_other  median_growth_gbex
+group                                                                                                      
+constant scale (L1, E1)                         4      1.35      0                 2.21                2.97
+scale varies, evgam can represent it           23      0.73     16                 2.18                1.54
+scale varies, evgam cannot represent it        14      1.13      3                 1.32                1.46
+Frechet or normal noise                         3      1.51      0                 1.55                2.49
+
+main run, gbex against GPD reg.: R < 1 in 8 of 44 settings (without a group: [])
+                                         settings  median_R  gains  median_growth_other  median_growth_gbex
+group                                                                                                      
+constant scale (L1, E1)                         4      1.39      0                 2.14                2.97
+scale varies, evgam can represent it           23      1.06      6                 1.58                1.54
+scale varies, evgam cannot represent it        14      1.15      2                 1.35                1.46
+Frechet or normal noise                         3      1.30      0                 1.58                2.49
+
+oracle run, gbex against evgam, per setting (sorted by R):
+                        R                                    group  growth_other  growth_gbex
+setting                                                                                      
+ncurve_E2_n10000    0.499     scale varies, evgam can represent it         3.455        1.724
+L4_n5000            0.559     scale varies, evgam can represent it         2.821        1.576
+L2_n5000            0.567     scale varies, evgam can represent it         2.988        1.693
+L3_n5000            0.569     scale varies, evgam can represent it         2.884        1.641
+shape_d02_n10000    0.585     scale varies, evgam can represent it         4.681        2.740
+E2_n5000            0.640     scale varies, evgam can represent it         2.551        1.632
+shape_d02_n5000     0.667     scale varies, evgam can represent it         4.047        2.700
+shape_d01_n10000    0.689     scale varies, evgam can represent it         3.690        2.544
+step_p10_n2000      0.738     scale varies, evgam can represent it         2.334        1.723
+ncurve_E2_n2000     0.741     scale varies, evgam can represent it         2.107        1.562
+E2_n1000            0.747     scale varies, evgam can represent it         2.139        1.598
+L2_n1000            0.773     scale varies, evgam can represent it         2.280        1.762
+L3_n1000            0.785     scale varies, evgam can represent it         2.240        1.758
+pe3_n5000           0.802     scale varies, evgam can represent it         3.696        2.962
+shape_d01_n5000     0.816     scale varies, evgam can represent it         3.000        2.447
+base_n5000          0.819     scale varies, evgam can represent it         3.576        2.929
+gn1_n5000           0.837     scale varies, evgam can represent it         3.208        2.686
+pe2_n5000           0.841     scale varies, evgam can represent it         3.519        2.960
+L4_n1000            0.848     scale varies, evgam can represent it         2.113        1.791
+gn2_n5000           0.888     scale varies, evgam can represent it         3.225        2.864
+gn3_n5000           0.891     scale varies, evgam can represent it         3.139        2.797
+E3_rho1_n5000       1.021  scale varies, evgam cannot represent it         1.383        1.412
+E3_S02_n5000        1.028  scale varies, evgam cannot represent it         1.726        1.775
+E3_S02_n1000        1.040  scale varies, evgam cannot represent it         1.814        1.887
+shape_d01_n1000     1.085     scale varies, evgam can represent it         2.059        2.234
+E3_S01_n5000        1.094  scale varies, evgam cannot represent it         2.437        2.665
+dim_p30_n5000       1.148  scale varies, evgam cannot represent it         1.283        1.472
+E3_n5000            1.167  scale varies, evgam cannot represent it         1.271        1.484
+E3_rho1_n1000       1.175  scale varies, evgam cannot represent it         1.360        1.598
+ncurve_E3_n2000     1.185  scale varies, evgam cannot represent it         1.336        1.582
+ncurve_E3_n10000    1.189  scale varies, evgam cannot represent it         1.234        1.467
+E3_n1000            1.207  scale varies, evgam cannot represent it         1.405        1.696
+E3_S01_n1000        1.223  scale varies, evgam cannot represent it         1.981        2.423
+dim_d6_n5000        1.234  scale varies, evgam cannot represent it         1.255        1.549
+shape_d02_n1000     1.294     scale varies, evgam can represent it         2.407        3.115
+E3_S08_n5000        1.361  scale varies, evgam cannot represent it         2.116        2.880
+gp_frechet_n2000    1.519                  Frechet or normal noise         3.254        4.941
+tail_frechet_n5000  1.525                  Frechet or normal noise         1.982        3.022
+L1_n1000            1.539                  constant scale (L1, E1)         2.248        3.461
+tail_normal_n5000   1.605                  Frechet or normal noise         1.346        2.160
+E1_n1000            1.746                  constant scale (L1, E1)         2.215        3.868
+L1_n5000            1.902                  constant scale (L1, E1)         2.806        5.337
+E1_n5000            1.952                  constant scale (L1, E1)         2.546        4.970
+E3_S08_n1000        2.048  scale varies, evgam cannot represent it         1.620        3.318
+
+oracle run, relative error in ladder A (n = 5000), E2 and E3:
+method   Rel.-exc.               GPD reg.                 EGAM                 GBEX              
+level         0.99  0.999 0.9999     0.99  0.999 0.9999   0.99  0.999 0.9999   0.99  0.999 0.9999
+setting                                                                                          
+L2_n5000     0.016  0.040  0.151    0.060  0.087  0.184  0.066  0.096  0.198  0.086  0.114  0.146
+L3_n5000     0.019  0.046  0.158    0.063  0.094  0.188  0.069  0.102  0.200  0.084  0.110  0.138
+L4_n5000     0.017  0.042  0.147    0.064  0.089  0.184  0.069  0.097  0.196  0.085  0.112  0.134
+E2_n5000     0.450  0.753  1.074    0.134  0.154  0.188  0.079  0.110  0.203  0.104  0.137  0.170
+E3_n5000     0.431  0.746  1.074    0.205  0.243  0.253  0.190  0.222  0.241  0.125  0.165  0.186
+
+common-shape checks quoted in the thesis (oracle, 0.9999, gbex / evgam): own shapes, gbex with the mean of its own shape, both with the mean shape of evgam
+                     own  own_mean  evgam
+setting                                  
+L4_n5000            0.68      0.66   0.91
+E2_n5000            0.84      0.80   0.99
+E3_n5000            0.77      0.76   0.71
+shape_d02_n5000     0.76      1.03   0.97
+shape_d02_n10000    0.61      0.93   0.90
+base_n5000          0.95      1.13   1.05
+gp_frechet_n2000    1.75      1.70   1.04
+tail_frechet_n5000  1.08      1.05   0.75
+
+error at 0.9999 relative to evgam, own shape against the mean shape of evgam for both (oracle run, Student-t settings with a constant shape, own estimate at 0.99 kept); ahead = number of settings with a ratio below one:
+      settings  median_own  median_common  ahead_own  ahead_common
+GBEX      29.0        0.77           0.91       27.0          29.0
+ERF       29.0        0.95           0.81       15.0          29.0
+
