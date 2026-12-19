@@ -1,5 +1,8 @@
 # Sandbox: replication of Pasche & Engelke (2024), Supplementary S.3, Model 1, and run times
 
+Run in November 2026 with the code of that time; the files in `results/` are those runs. Section 6.1
+of the thesis uses the gbex value on the authors' data set (4.08 against their 4.06).
+
 **Purpose.**
 1. Check that our implementations (`r/fit_methods.R`, `src/evt_thesis/conditional.py`,
    `src/evt_thesis/r_bridge.py`) reproduce a published simulation study (variant `paper`).
@@ -8,16 +11,16 @@
 
 **Data design (agreed with Dr. Meier, 19.11.2026).** In every replication, the training data
 and the validation data are simulated *separately*; the test points are 5000 fixed Halton points.
-The validation data are only used for tuning / early stopping (so far by EQRN; gbex and ERF tune by
-cross-validation on the training data, as their authors do). This is also the paper's design.
+The validation data are only used for tuning / early stopping (when this replication was run, gbex and ERF
+were still tuned by cross-validation; the final study tunes all methods on the validation set, see
+Section 4.5 of the thesis). This is also the paper's design.
 
 ## Run everything (recommended)
 
-In the Mac's Terminal app (Mac plugged in):
+From the repository root, conda environment active:
 
 ```bash
-cd ~/Documents/bachelorarbeit-evt
-nohup caffeinate -ims bash sandbox/replicate_pasche2024_S3/run_all.sh > sandbox/replicate_pasche2024_S3/run.log 2>&1 &
+bash sandbox/replicate_pasche2024_S3/run_all.sh > sandbox/replicate_pasche2024_S3/run.log 2>&1
 ```
 
 Progress: `tail -n 15 sandbox/replicate_pasche2024_S3/run.log`. The four steps:

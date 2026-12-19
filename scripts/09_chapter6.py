@@ -48,7 +48,7 @@ What it adds:
        valid_share             share of test points at which the saved quantiles of the method are
                                those of a GPD above the threshold; below 0.9 the split is not
                                drawn (EGAM in dim_p100_n5000, step_p40_n2000 and at n = 500)
-     The budget of a setting is cached in <out>/budget/<setting>.csv; a second call only
+     The budget of a setting is cached in <out>/budget_v2/<setting>.csv; a second call only
      computes the missing settings (--max-seconds stops early, call again to continue).
 
 Output (default results/chapter6):
@@ -772,7 +772,7 @@ def tau0_figure(results: Path, out: Path):
 # comparison with the published numbers (Section 6.1)
 # ---------------------------------------------------------------------------
 # Paper values READ OFF THE FIGURES of the papers by eye (about 5-10 %; checked 08.12.2026,
-# claude/BLOCK1_VS_PAPERS_2026-12-08.md). measure: "rise" = mean over replications of RISE,
+# Appendix C.1 of the thesis). measure: "rise" = mean over replications of RISE,
 # "rmise" = sqrt(mean over replications of RISE^2). run: P&E use the true threshold -> oracle.
 # n_paper: sample size in the paper; tuning: where the paper tunes. Our methods tune on n and a
 # separate 0.4 n and are refitted on 1.4 n (EQRN: trained on n, 0.4 n for validation).

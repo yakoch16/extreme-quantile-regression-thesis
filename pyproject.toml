@@ -5,10 +5,14 @@ build-backend = "setuptools.build_meta"
 [project]
 name = "evt-thesis"
 version = "1.0.0"
-description = "Extreme quantile regression: a simulation study comparing classical extreme value models and machine learning (bachelor thesis, ETH Zurich)"
+description = "Code and results of the bachelor thesis 'Extreme Quantile Regression: A Simulation Study of Classical and Machine Learning Extreme Value Models' (ETH Zurich, 2026)"
 authors = [{ name = "Yannick Koch" }]
 license = { text = "MIT" }
 requires-python = ">=3.10"
+dependencies = ["numpy>=2", "scipy", "pandas", "matplotlib", "scikit-learn"]
+
+[project.optional-dependencies]
+test = ["pytest"]
 
 [tool.setuptools.packages.find]
 where = ["src"]

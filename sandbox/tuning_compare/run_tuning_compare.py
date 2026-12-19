@@ -5,7 +5,7 @@ Nothing in scripts/, src/ or r/ is changed: this script only CALLS the existing 
 (r/fit_methods.R already contains both tuning modes, "valid" and "cv").
 
 Arms (per method, on exactly the same data, threshold and test points)
-    valid     OURS (main run): fit on the n training points, choose the hyperparameters by
+    valid     OURS without the refit: fit on the n training points, choose the hyperparameters by
               the deviance of the 0.4 n validation points, no refit.
     cv_all    AUTHORS, same data budget: repeated 5-fold CV (3 repetitions) on training +
               validation data pooled (1.4 n), then the final fit on all 1.4 n.
@@ -13,7 +13,7 @@ Arms (per method, on exactly the same data, threshold and test points)
               (the validation data are not used). Separates "selection rule" from "more data".
     default   no tuning: gbex B = 200, depth (1, 1); ERF kappa = 5 (package default);
               fitted on the n training points.
-    valid_refit  OURS + refit (added 26.11. evening): the hyperparameters chosen by
+    valid_refit  OURS as in the main run (refit): the hyperparameters chosen by
               `valid`, refitted on training + validation data pooled (1.4 n). Tests
               whether the gain of cv_all comes from the extra data rather than from CV.
               Not in the default arms; run e.g. --arms valid valid_refit --out refit.

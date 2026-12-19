@@ -6,7 +6,7 @@
 cd "$(dirname "$0")/../.." || exit 1          # project folder
 source "$(conda info --base)/etc/profile.d/conda.sh"
 conda activate evt-thesis
-export TORCH_VERIFY_LOAD=FALSE                 # torch workaround for EQRN on this Mac
+export TORCH_VERIFY_LOAD=FALSE                 # workaround for a torch loading error on macOS
 S=sandbox/replicate_pasche2024_S3/run_replication.py
 
 step() {

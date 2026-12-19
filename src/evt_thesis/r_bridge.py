@@ -70,7 +70,7 @@ R_METHODS = ("erf", "gbex", "evgam", "eqrn")
 def rscript_path() -> str:
     """Rscript of the conda env this Python runs in; override with EVT_RSCRIPT.
 
-    The env's own Rscript comes first: on the ada servers a system R (4.5,
+    The env's own Rscript comes first: on the SfS servers a system R (4.5,
     without our packages) can come before it on the PATH."""
     env_r = Path(sys.prefix) / "bin" / "Rscript"
     path = os.environ.get("EVT_RSCRIPT") or (str(env_r) if env_r.exists() else None) \
@@ -83,7 +83,7 @@ def rscript_path() -> str:
 def r_env() -> dict:
     """Environment for the R processes, without the library settings of a system R.
 
-    The ada servers set R_LIBS_SITE (and R_INST_PREFIX) for their own R 4.5; with
+    The SfS servers set R_LIBS_SITE (and R_INST_PREFIX) for their own R 4.5; with
     them, the conda R would look for (and install) packages in the system
     library instead of its own."""
     env = dict(os.environ)

@@ -64,7 +64,7 @@ configuration (config.json records it; a mismatch or an old folder is refused):
   Quick local test, every method once on tiny data, 10 settings covering every block
   (--blocks is ignored; about 3 min on a laptop, 1 min with --workers 4):
       python scripts/05_simulation_study.py --quick --out results/quick_test
-  Pilot on ada, 2 replications of every setting, gives the run times:
+  Pilot on the SfS servers, 2 replications of every setting, gives the run times:
       nice -n 7 python scripts/05_simulation_study.py --pilot --workers auto --out results/pilot_new
   Full main run (all 57 settings, 100 replications each, all nine methods plus the two
   reference methods in block 1; switches as decided on 01.12.2026):
@@ -73,7 +73,7 @@ configuration (config.json records it; a mismatch or an old folder is refused):
   Afterwards, refit only the failed fits (e.g. timeouts) of that run:
       nice -n 7 python scripts/05_simulation_study.py --retry-failed --workers auto --out results/main
   --workers auto uses the free cores of the machine (cores - current load - 4).
-  Several ada machines can work on the SAME run at the same time: start the
+  Several machines can work on the SAME run at the same time: start the
   same command on each (the home folder is shared). Every replication is
   claimed with a lock folder, so none is computed twice.
   Oracle run (true threshold, u as covariate as in the main run; same data as the
@@ -524,7 +524,7 @@ def _save_predictions(out_dir, name, rep, labels, preds, retry):
 
 
 def _lock(out_dir, name, rep):
-    """Claim a replication (atomic mkdir, also on the shared network home of the ada
+    """Claim a replication (atomic mkdir, also on the shared network home of the SfS
     machines). Returns False if it is finished or claimed by another runner."""
     folder = out_dir / "raw" / name
     folder.mkdir(parents=True, exist_ok=True)

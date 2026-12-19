@@ -14,7 +14,7 @@ replications and compare it with the asymptotic ML values at k exceedances:
     sd of the relative error of the excess Q - u at level tau = sqrt((1 + xi)(2 - 2c + (1 + xi)c^2) / k),
 evaluated at the PSEUDO-TRUE shape xi* (columns *_pred) and, for the excess, also at the
 method's own mean xi_hat (columns *_plugin, what a user of the formula would plug in) (KL-closest GPD above the true threshold, from
-claude/gpd_bias_2026-11-25.md: Student-t4 0.115, Frechet alpha = 4 0.227; only for tau0 = 0.8 and
+Section 6.11 of the thesis: Student-t4 0.115, Frechet alpha = 4 0.227; only for tau0 = 0.8 and
 the settings whose noise has tail index 0.25 with constant shape). The formula holds for ONE GPD
 with constant parameters fitted to k exceedances: Semi-cond and Rel.-exc. in the ORACLE run are
 the clean test. Methods with covariates have more parameters and are expected to be noisier;
@@ -76,7 +76,7 @@ import pandas as pd
 GPD_METHODS = ["Semi-cond", "Rel.-exc.", "GPD reg.", "EGAM", "GBEX", "ERF", "EQRN"]
 DEFAULT_SETTINGS = ["tail_frechet_n5000", "gp_frechet_n2000", "L4_n1000", "L4_n5000",
                     "E2_n1000", "E2_n5000"]
-# pseudo-true shape at tau0 = 0.8 (claude/gpd_bias_2026-11-25.md); noise with tail index 0.25
+# pseudo-true shape at tau0 = 0.8 (Section 6.11 of the thesis); noise with tail index 0.25
 T4_PREFIXES = ("L1_", "L2_", "L3_", "L4_", "E1_", "E2_", "E3_", "ncurve_", "R1_", "R2_", "dim_")
 
 

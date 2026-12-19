@@ -1,5 +1,5 @@
-"""Code for the bachelor thesis "Extreme Quantile Regression: A Simulation Study Comparing
-Classical Extreme Value Models and Machine Learning" (ETH Zurich, 2026).
+"""Code for the bachelor thesis "Extreme Quantile Regression: A Simulation Study of Classical
+and Machine Learning Extreme Value Models" (ETH Zurich, 2026).
 
 Modules
 -------

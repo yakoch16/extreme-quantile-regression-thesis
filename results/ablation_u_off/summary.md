@@ -1,6 +1,6 @@
 # Simulation study: status 2026-12-09 03:27
 
-Folder `/sfs/u/yakoch/bachelorarbeit-evt/results/ablation_u_off`. Error: RISE at the test points (lower is better), mean over the replications without failed fits. `failed` = number of failed fits. EGAM s-xi and EQRN paper are reference methods (block 1 only), not candidates for `best`.
+Folder `results/ablation_u_off`. Error: RISE at the test points (lower is better), mean over the replications without failed fits. `failed` = number of failed fits. EGAM s-xi and EQRN paper are reference methods (block 1 only), not candidates for `best`.
 
 
 ## RISE at tau = 0.99

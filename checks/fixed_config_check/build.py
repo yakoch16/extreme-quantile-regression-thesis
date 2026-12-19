@@ -1,6 +1,7 @@
 """Build rule matrices: for every method, arrays [setting, rep, rule] of log error
 for (a) every fixed configuration, (b) restricted-tuning rules, plus the tuned candidate.
-Saves a pickle per method to /home/claude/check_fixed/cache/."""
+Saves a pickle per method to results/chapter6/tuning/fixed_config_check/ (not in the
+repository; re-created by this script)."""
 # Independent check for Section "Choice of the tuning parameters" (16.12.2026): is there a fixed
 # configuration, or a rule in n and the level, that is more accurate than the tuned candidate?
 # Written and run by an independent instance of Claude (Fable 5.2) that was given only the candidate

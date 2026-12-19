@@ -1,21 +1,27 @@
 # Sandbox: our tuning vs the authors' tuning (gbex, ERF)
 
+Run on 26–27 November 2026 with the code and tuning grids of that time, before the final grids of
+the main run were fixed (50 replications per setting). The results quoted in Section 4.5 of the
+thesis are in `results/`: `tuning_compare_errors.csv` (errors per arm and paired log ratios with
+95 % intervals) and `tuning_compare_choices.csv` (chosen hyperparameters and run times). The
+per-replication files are not included.
+
 Question of Dr. Meier (26.11.2026): are the results of gbex and ERF with our tuning
 (separate validation set, no refit) comparable with the tuning the authors use
 (repeated K-fold cross-validation)?
 
 Nothing outside this folder is changed. `run_tuning_compare.py` only calls the existing
-code; `r/fit_methods.R` already contains both tuning modes. It runs on `main` and on `study-a`.
+code; `r/fit_methods.R` already contains both tuning modes.
 
 ## Arms (same data, same threshold, same test points, same grids)
 
 | arm | fitted on | hyperparameters chosen by |
 |---|---|---|
-| `valid` (ours, = main run) | n training points | deviance on the 0.4 n validation points, no refit |
+| `valid` (ours, without the refit) | n training points | deviance on the 0.4 n validation points, no refit |
 | `cv_all` (authors, same data budget) | n + 0.4 n pooled | 5-fold CV × 3 on the pooled data, then refit on all of it |
 | `cv_train` (authors' rule, less data) | n training points | 5-fold CV × 3 on the training data |
 | `default` | n training points | none: gbex B = 200, depth (1,1); ERF κ = 5 |
-| `valid_refit` (added 26.11. evening) | n + 0.4 n pooled | the values chosen by `valid`, refitted on the pooled data; not in the default arms |
+| `valid_refit` (ours, as in the main run) | n + 0.4 n pooled | the values chosen by `valid`, refitted on the pooled data; not in the default arms |
 
 `cv_all` vs `valid` answers "would the thesis results change with the authors' tuning?".
 `cv_train` vs `valid` shows how much of that is the selection rule and how much the extra data.
@@ -33,7 +39,7 @@ code; `r/fit_methods.R` already contains both tuning modes. It runs on `main` an
 For main-run settings the data, seeds and threshold are those of `scripts/05_simulation_study.py`,
 so the arm `valid` reproduces the main run.
 
-Differences from the papers that remain in `step_p40_n2000` (state them in the thesis):
+Differences from the papers that remain in `step_p40_n2000`:
 5000 scrambled Halton test points (papers: 1000 Halton points); shared grf threshold fitted on the
 training data; gbex boosts ξ directly (`gamma_positive = FALSE`) and tunes depth and B jointly
 (Velthoen fix depth (1,1) for this model and tune B); CV with 3 repetitions (Velthoen: 5–10);
