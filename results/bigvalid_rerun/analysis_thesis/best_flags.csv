@@ -1,0 +1,7 @@
+setting,block,level,best_rel_err,best_RISE,RISE_differs,class_of_rel_err_best_under_RISE,class_of_RISE_best_under_rel_err
+E3_n1000,2,0.99,GBEX,GBEX,False,best,best
+E3_n1000,2,0.999,GBEX,GBEX,False,best,best
+E3_n1000,2,0.9999,GBEX,GBEX,False,best,best
+L4_n1000,2,0.99,GBEX,GBEX,False,best,best
+L4_n1000,2,0.999,GBEX,GBEX,False,best,best
+L4_n1000,2,0.9999,GBEX,GBEX,False,best,best

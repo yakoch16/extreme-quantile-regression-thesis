@@ -1,0 +1,13 @@
+diff --git a/scripts/05_simulation_study.py b/scripts/05_simulation_study.py
+index 814f653..2916575 100644
+--- a/scripts/05_simulation_study.py
++++ b/scripts/05_simulation_study.py
+@@ -168,7 +168,7 @@ LEVELS = [0.8, 0.9, 1 - 10 ** -1.5, 0.99, 1 - 10 ** -2.5, 0.999, 1 - 10 ** -3.5,
+ LABELS = ["0.8", "0.9", "0.9684", "0.99", "0.9968", "0.999", "0.99968", "0.9999"]
+ N_TEST = 5000
+ VALID_FRAC = 0.4                     # n_valid = 0.4 n (2000 for n = 5000, as in the paper)
+-R_TIMEOUT = 7200                     # seconds per R fit (1 h was too short for the old gbex CV)
++R_TIMEOUT = 14400                     # seconds per R fit (1 h was too short for the old gbex CV)
+ METHODS = ["uncond", "semicond", "relexc", "gpdreg", "egam", "gbex", "erf", "eqrn", "qrf"]
+ # Reference methods (decision 02.12.2026): run in the settings of block 1 only, unless
+ # they are named with --methods. Not tuned on candidates, not refitted, never "best method".

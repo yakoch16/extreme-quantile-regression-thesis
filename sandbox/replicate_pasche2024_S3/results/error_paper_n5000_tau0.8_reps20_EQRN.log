@@ -1,0 +1,15 @@
+Traceback (most recent call last):
+  File "/Users/yannickkoch/Documents/bachelorarbeit-evt/sandbox/replicate_pasche2024_S3/run_replication.py", line 400, in main
+    Q, info = run_method(key, args.variant, args.seed + r, d, levels)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/yannickkoch/Documents/bachelorarbeit-evt/sandbox/replicate_pasche2024_S3/run_replication.py", line 190, in run_method
+    Q = m.predict_quantile(Xte, levels, ute)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/yannickkoch/Documents/bachelorarbeit-evt/src/evt_thesis/r_bridge.py", line 143, in predict_quantile
+    raise RuntimeError(f"R method '{self.method}' failed:\n{res.stderr[-3000:]}")
+RuntimeError: R method 'eqrn' failed:
+Error in if (abs(loss_log_train[e] - loss_log_train[e - 1]) < tol) { : 
+  missing value where TRUE/FALSE needed
+Calls: fit_one -> EQRN_fit_restart -> fit_fct
+Execution halted
+

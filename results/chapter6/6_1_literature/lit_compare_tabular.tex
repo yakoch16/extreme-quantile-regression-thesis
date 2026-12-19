@@ -1,0 +1,25 @@
+\begin{tabular}{@{}lcccccc@{}}
+  \toprule
+  Setting & Baseline & evgam & gbex & ERF & EQRN & QRF \\
+  \midrule
+  \multicolumn{7}{@{}l}{\citet{pasche2024}, $n = 5000$: RISE at $\tau = 0.999$, true threshold, baseline Semi-cond.} \\
+  base & 5.84 / 5.65 & 3.15 / 9 & 2.87 / 4 & --- & 3.39 / 2.6 & --- \\
+  pe2 & 18.5 / 19 & 6.25 / 21 & 7.02 / 8.7 & --- & 7.47 / 6.9 & --- \\
+  pe3 & 18.2 / 16 & 6.40 / --- & 6.63 / 12.8 & --- & 7.36 / 8.4 & --- \\
+  \midrule
+  \multicolumn{7}{@{}l}{\citet{velthoen2023}, $n = 2000, 5000$: $\sqrt{\mathrm{MISE}}$ at $\tau = 0.9995$, estimated threshold, baseline Uncond.} \\
+  step, $p = 40$ & 4.80 / 5 & --- & 2.88 / 3.3 & --- & --- & 6.63 / 6.2 \\
+  base & 8.17 / 8.7 & --- & 5.37 / 5.6 & --- & --- & 9.62 / 9.6 \\
+  \midrule
+  \multicolumn{7}{@{}l}{\citet{gnecco2024}, $n = 2000$: $\sqrt{\mathrm{MISE}}$ at $\tau = 0.999$, estimated threshold, baseline Semi-cond.} \\
+  step, $p = 10$ & 3.52 / 3.7 & 2.56 / 2.95 & 2.20 / 2.38 & 2.25 / 2.35 & --- & 4.74 / 4.85 \\
+  \midrule
+  \multicolumn{7}{@{}l}{\citet{gnecco2024}, $n = 5000$: RISE at $\tau = 0.9995$, estimated threshold, baseline Semi-cond.} \\
+  gn1 & 13.3 / 13.3 & --- & 4.74 / 6.5 & 6.48 / 5.7 & --- & 10.4 / 12.8 \\
+  gn2 & 8.08 / 8 & --- & 5.98 / 6.3 & 6.84 / 6.8 & --- & 11.0 / 12.3 \\
+  gn3 & 3.89 / 3.8 & --- & 2.90 / 3 & 3.32 / 3.2 & --- & 4.99 / 5.4 \\
+  \midrule
+  \multicolumn{7}{@{}l}{\citet{gardes2025}, $n = 2000$: symmetric relative error at $\tau = 0.999$, estimated threshold} \\
+  gp & --- & --- & --- & 0.36 / 0.55 & 0.30 / 0.52 & --- \\
+  \bottomrule
+\end{tabular}

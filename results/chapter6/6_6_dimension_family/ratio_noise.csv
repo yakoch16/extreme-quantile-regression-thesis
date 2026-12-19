@@ -1,0 +1,109 @@
+run,setting,level,method,ratio
+main,tail_frechet_n5000,0.99,Uncond,1.5530769520138568
+main,tail_frechet_n5000,0.99,Semi-cond,0.7486184062658896
+main,tail_frechet_n5000,0.99,Rel.-exc.,0.8182909863171552
+main,tail_frechet_n5000,0.99,GPD reg.,0.7587836426859741
+main,tail_frechet_n5000,0.99,EGAM,0.7645173918768989
+main,tail_frechet_n5000,0.99,GBEX,0.8883302848031495
+main,tail_frechet_n5000,0.99,ERF,1.1071067334506708
+main,tail_frechet_n5000,0.99,EQRN,0.8223990559829744
+main,tail_frechet_n5000,0.99,QRF,1.2333925062224544
+main,tail_frechet_n5000,0.999,Uncond,1.065261867419517
+main,tail_frechet_n5000,0.999,Semi-cond,0.9840663759145782
+main,tail_frechet_n5000,0.999,Rel.-exc.,1.160892605328838
+main,tail_frechet_n5000,0.999,GPD reg.,1.0067713472527897
+main,tail_frechet_n5000,0.999,EGAM,0.9777508705685711
+main,tail_frechet_n5000,0.999,GBEX,1.2072888394580186
+main,tail_frechet_n5000,0.999,ERF,1.5288533210131134
+main,tail_frechet_n5000,0.999,EQRN,1.0410111982625079
+main,tail_frechet_n5000,0.999,QRF,1.0927095514057936
+main,tail_frechet_n5000,0.9999,Uncond,0.7411679610577501
+main,tail_frechet_n5000,0.9999,Semi-cond,1.3728910984888862
+main,tail_frechet_n5000,0.9999,Rel.-exc.,1.6798850521708342
+main,tail_frechet_n5000,0.9999,GPD reg.,1.3379939579500746
+main,tail_frechet_n5000,0.9999,EGAM,1.1761295300244334
+main,tail_frechet_n5000,0.9999,GBEX,1.6891320126466702
+main,tail_frechet_n5000,0.9999,ERF,2.2162625507377167
+main,tail_frechet_n5000,0.9999,EQRN,1.1936716433252772
+main,tail_frechet_n5000,0.9999,QRF,1.0863360970993434
+main,tail_normal_n5000,0.99,Uncond,1.1544734480768601
+main,tail_normal_n5000,0.99,Semi-cond,0.9559616083990041
+main,tail_normal_n5000,0.99,Rel.-exc.,0.9385302744440045
+main,tail_normal_n5000,0.99,GPD reg.,0.8955925305183869
+main,tail_normal_n5000,0.99,EGAM,0.8491096198507181
+main,tail_normal_n5000,0.99,GBEX,0.7324264291104059
+main,tail_normal_n5000,0.99,ERF,0.8120168713401954
+main,tail_normal_n5000,0.99,EQRN,0.7946986254211255
+main,tail_normal_n5000,0.99,QRF,0.7200798272964347
+main,tail_normal_n5000,0.999,Uncond,1.544890981412075
+main,tail_normal_n5000,0.999,Semi-cond,1.178586647076154
+main,tail_normal_n5000,0.999,Rel.-exc.,1.1318945025108684
+main,tail_normal_n5000,0.999,GPD reg.,1.0456054114448303
+main,tail_normal_n5000,0.999,EGAM,0.9030298139955777
+main,tail_normal_n5000,0.999,GBEX,0.8462157379143712
+main,tail_normal_n5000,0.999,ERF,0.8949493423900992
+main,tail_normal_n5000,0.999,EQRN,0.7721266576673492
+main,tail_normal_n5000,0.999,QRF,0.6253053334649779
+main,tail_normal_n5000,0.9999,Uncond,2.1724833288762677
+main,tail_normal_n5000,0.9999,Semi-cond,1.4923691682943458
+main,tail_normal_n5000,0.9999,Rel.-exc.,1.3747548473673292
+main,tail_normal_n5000,0.9999,GPD reg.,1.2065699773311007
+main,tail_normal_n5000,0.9999,EGAM,0.9096770682222914
+main,tail_normal_n5000,0.9999,GBEX,1.0082467947386127
+main,tail_normal_n5000,0.9999,ERF,0.9057018499827387
+main,tail_normal_n5000,0.9999,EQRN,0.6816165338102435
+main,tail_normal_n5000,0.9999,QRF,0.6114191679739507
+oracle,tail_frechet_n5000,0.99,Uncond,1.5530769520138568
+oracle,tail_frechet_n5000,0.99,Semi-cond,0.6675695830394277
+oracle,tail_frechet_n5000,0.99,Rel.-exc.,0.6367492841358582
+oracle,tail_frechet_n5000,0.99,GPD reg.,0.6931437304351025
+oracle,tail_frechet_n5000,0.99,EGAM,0.6979702914299595
+oracle,tail_frechet_n5000,0.99,GBEX,0.7460580927523249
+oracle,tail_frechet_n5000,0.99,ERF,0.9299119749793289
+oracle,tail_frechet_n5000,0.99,EQRN,0.7299950389430498
+oracle,tail_frechet_n5000,0.99,QRF,1.2333925062224538
+oracle,tail_frechet_n5000,0.999,Uncond,1.0652618674195171
+oracle,tail_frechet_n5000,0.999,Semi-cond,0.8992822317369517
+oracle,tail_frechet_n5000,0.999,Rel.-exc.,0.8645318505020546
+oracle,tail_frechet_n5000,0.999,GPD reg.,0.9292152616617797
+oracle,tail_frechet_n5000,0.999,EGAM,0.9040759727122648
+oracle,tail_frechet_n5000,0.999,GBEX,1.0460743714695566
+oracle,tail_frechet_n5000,0.999,ERF,1.3289380649445603
+oracle,tail_frechet_n5000,0.999,EQRN,0.9246024469120147
+oracle,tail_frechet_n5000,0.999,QRF,1.0927095514057936
+oracle,tail_frechet_n5000,0.9999,Uncond,0.7411679610577497
+oracle,tail_frechet_n5000,0.9999,Semi-cond,1.2721024204955942
+oracle,tail_frechet_n5000,0.9999,Rel.-exc.,1.1961644708834838
+oracle,tail_frechet_n5000,0.9999,GPD reg.,1.2318646330359615
+oracle,tail_frechet_n5000,0.9999,EGAM,1.0883811813566873
+oracle,tail_frechet_n5000,0.9999,GBEX,1.519358045719484
+oracle,tail_frechet_n5000,0.9999,ERF,2.0042612471374506
+oracle,tail_frechet_n5000,0.9999,EQRN,1.052150748678612
+oracle,tail_frechet_n5000,0.9999,QRF,1.0863360970993423
+oracle,tail_normal_n5000,0.99,Uncond,1.1544734480768601
+oracle,tail_normal_n5000,0.99,Semi-cond,0.9436808952646217
+oracle,tail_normal_n5000,0.99,Rel.-exc.,0.9251143159246021
+oracle,tail_normal_n5000,0.99,GPD reg.,0.8791644565984781
+oracle,tail_normal_n5000,0.99,EGAM,0.8329808772006064
+oracle,tail_normal_n5000,0.99,GBEX,0.696944104095727
+oracle,tail_normal_n5000,0.99,ERF,0.7783322505376915
+oracle,tail_normal_n5000,0.99,EQRN,0.7593887455513887
+oracle,tail_normal_n5000,0.99,QRF,0.7200798272964335
+oracle,tail_normal_n5000,0.999,Uncond,1.5448909814120748
+oracle,tail_normal_n5000,0.999,Semi-cond,1.1579999850135267
+oracle,tail_normal_n5000,0.999,Rel.-exc.,1.0847446185207317
+oracle,tail_normal_n5000,0.999,GPD reg.,1.0147084787973744
+oracle,tail_normal_n5000,0.999,EGAM,0.8796290039684864
+oracle,tail_normal_n5000,0.999,GBEX,0.8304492781881693
+oracle,tail_normal_n5000,0.999,ERF,0.882887068468825
+oracle,tail_normal_n5000,0.999,EQRN,0.7299387415195925
+oracle,tail_normal_n5000,0.999,QRF,0.6253053334649774
+oracle,tail_normal_n5000,0.9999,Uncond,2.1724833288762677
+oracle,tail_normal_n5000,0.9999,Semi-cond,1.45915104311525
+oracle,tail_normal_n5000,0.9999,Rel.-exc.,1.2671031631971894
+oracle,tail_normal_n5000,0.9999,GPD reg.,1.1520840143608768
+oracle,tail_normal_n5000,0.9999,EGAM,0.8819756924883191
+oracle,tail_normal_n5000,0.9999,GBEX,1.0143684385022242
+oracle,tail_normal_n5000,0.9999,ERF,0.9261688850161216
+oracle,tail_normal_n5000,0.9999,EQRN,0.6528920350632751
+oracle,tail_normal_n5000,0.9999,QRF,0.6114191679739501

@@ -1,0 +1,145 @@
+setting,level,main,oracle,group
+E1_n1000,0.99,Semi-cond,Semi-cond,location-scale
+E1_n1000,0.999,Semi-cond,Semi-cond,location-scale
+E1_n1000,0.9999,Semi-cond,Semi-cond,location-scale
+E1_n5000,0.99,Semi-cond,Semi-cond,location-scale
+E1_n5000,0.999,Semi-cond,Semi-cond,location-scale
+E1_n5000,0.9999,Semi-cond,Semi-cond,location-scale
+E2_n1000,0.99,GBEX,GBEX,location-scale
+E2_n1000,0.999,GBEX,GBEX,location-scale
+E2_n1000,0.9999,GBEX,GBEX,location-scale
+E2_n5000,0.99,EGAM,EGAM,location-scale
+E2_n5000,0.999,EGAM,EGAM,location-scale
+E2_n5000,0.9999,GBEX,GBEX,location-scale
+E3_S01_n1000,0.99,Semi-cond,Semi-cond,location-scale
+E3_S01_n1000,0.999,Semi-cond,Semi-cond,location-scale
+E3_S01_n1000,0.9999,Semi-cond,Semi-cond,location-scale
+E3_S01_n5000,0.99,GBEX,GBEX,location-scale
+E3_S01_n5000,0.999,Semi-cond,Semi-cond,location-scale
+E3_S01_n5000,0.9999,Semi-cond,Semi-cond,location-scale
+E3_S02_n1000,0.99,GBEX,ERF,location-scale
+E3_S02_n1000,0.999,Uncond,Uncond,location-scale
+E3_S02_n1000,0.9999,Uncond,Uncond,location-scale
+E3_S02_n5000,0.99,GBEX,GBEX,location-scale
+E3_S02_n5000,0.999,GBEX,GBEX,location-scale
+E3_S02_n5000,0.9999,Semi-cond,Semi-cond,location-scale
+E3_S08_n1000,0.99,GBEX,GBEX,location-scale
+E3_S08_n1000,0.999,EGAM,GBEX,location-scale
+E3_S08_n1000,0.9999,QRF,QRF,location-scale
+E3_S08_n5000,0.99,GBEX,GBEX,location-scale
+E3_S08_n5000,0.999,GBEX,GBEX,location-scale
+E3_S08_n5000,0.9999,EQRN,EQRN,location-scale
+E3_n1000,0.99,ERF,ERF,location-scale
+E3_n1000,0.999,GPD reg.,GBEX,location-scale
+E3_n1000,0.9999,GPD reg.,GPD reg.,location-scale
+E3_n5000,0.99,GBEX,GBEX,location-scale
+E3_n5000,0.999,GBEX,GBEX,location-scale
+E3_n5000,0.9999,GBEX,GBEX,location-scale
+E3_rho1_n1000,0.99,ERF,ERF,location-scale
+E3_rho1_n1000,0.999,Uncond,GBEX,location-scale
+E3_rho1_n1000,0.9999,Uncond,Uncond,location-scale
+E3_rho1_n5000,0.99,QRF,ERF,location-scale
+E3_rho1_n5000,0.999,GBEX,GBEX,location-scale
+E3_rho1_n5000,0.9999,GBEX,GBEX,location-scale
+L1_n1000,0.99,Uncond,Uncond,scale
+L1_n1000,0.999,Uncond,Uncond,scale
+L1_n1000,0.9999,Uncond,Uncond,scale
+L1_n5000,0.99,Uncond,Uncond,scale
+L1_n5000,0.999,Uncond,Semi-cond,scale
+L1_n5000,0.9999,Uncond,Uncond,scale
+L2_n1000,0.99,GPD reg.,Rel.-exc.,scale
+L2_n1000,0.999,GPD reg.,Rel.-exc.,scale
+L2_n1000,0.9999,Rel.-exc.,Rel.-exc.,scale
+L2_n5000,0.99,GPD reg.,Rel.-exc.,scale
+L2_n5000,0.999,GPD reg.,Rel.-exc.,scale
+L2_n5000,0.9999,GBEX,GBEX,scale
+L3_n1000,0.99,EGAM,Rel.-exc.,scale
+L3_n1000,0.999,EGAM,Rel.-exc.,scale
+L3_n1000,0.9999,Rel.-exc.,Rel.-exc.,scale
+L3_n5000,0.99,EGAM,Rel.-exc.,scale
+L3_n5000,0.999,EGAM,Rel.-exc.,scale
+L3_n5000,0.9999,Rel.-exc.,GBEX,scale
+L4_n1000,0.99,GBEX,Rel.-exc.,scale
+L4_n1000,0.999,EGAM,Rel.-exc.,scale
+L4_n1000,0.9999,GPD reg.,Rel.-exc.,scale
+L4_n5000,0.99,EGAM,Rel.-exc.,scale
+L4_n5000,0.999,EGAM,Rel.-exc.,scale
+L4_n5000,0.9999,Rel.-exc.,GBEX,scale
+base_n5000,0.99,EGAM,GPD reg.,scale
+base_n5000,0.999,EGAM,GPD reg.,scale
+base_n5000,0.9999,EGAM,GBEX,scale
+dim_d6_n5000,0.99,GBEX,GBEX,location-scale
+dim_d6_n5000,0.999,GBEX,GBEX,location-scale
+dim_d6_n5000,0.9999,GBEX,GBEX,location-scale
+dim_p100_n5000,0.99,QRF,GBEX,location-scale
+dim_p100_n5000,0.999,GBEX,GBEX,location-scale
+dim_p100_n5000,0.9999,GBEX,GBEX,location-scale
+dim_p30_n5000,0.99,GBEX,GBEX,location-scale
+dim_p30_n5000,0.999,GBEX,GBEX,location-scale
+dim_p30_n5000,0.9999,GBEX,GBEX,location-scale
+gn1_n5000,0.99,EGAM,GPD reg.,scale
+gn1_n5000,0.999,EGAM,EGAM,scale
+gn1_n5000,0.9999,GBEX,GPD reg.,scale
+gn2_n5000,0.99,EGAM,GPD reg.,scale
+gn2_n5000,0.999,EGAM,EGAM,scale
+gn2_n5000,0.9999,EGAM,GPD reg.,scale
+gn3_n5000,0.99,GBEX,GPD reg.,scale
+gn3_n5000,0.999,EGAM,GPD reg.,scale
+gn3_n5000,0.9999,EGAM,GPD reg.,scale
+gp_frechet_n2000,0.99,QRF,GPD reg.,scale
+gp_frechet_n2000,0.999,EGAM,GPD reg.,scale
+gp_frechet_n2000,0.9999,EGAM,GPD reg.,scale
+ncurve_E2_n10000,0.99,EGAM,EGAM,location-scale
+ncurve_E2_n10000,0.999,EGAM,EGAM,location-scale
+ncurve_E2_n10000,0.9999,GBEX,GBEX,location-scale
+ncurve_E2_n2000,0.99,EGAM,EGAM,location-scale
+ncurve_E2_n2000,0.999,EGAM,EGAM,location-scale
+ncurve_E2_n2000,0.9999,GBEX,GBEX,location-scale
+ncurve_E2_n500,0.99,ERF,ERF,location-scale
+ncurve_E2_n500,0.999,GPD reg.,GPD reg.,location-scale
+ncurve_E2_n500,0.9999,QRF,GPD reg.,location-scale
+ncurve_E3_n10000,0.99,GBEX,GBEX,location-scale
+ncurve_E3_n10000,0.999,GBEX,GBEX,location-scale
+ncurve_E3_n10000,0.9999,GBEX,GBEX,location-scale
+ncurve_E3_n2000,0.99,GBEX,GBEX,location-scale
+ncurve_E3_n2000,0.999,GBEX,GBEX,location-scale
+ncurve_E3_n2000,0.9999,GBEX,GBEX,location-scale
+ncurve_E3_n500,0.99,ERF,ERF,location-scale
+ncurve_E3_n500,0.999,GPD reg.,EQRN,location-scale
+ncurve_E3_n500,0.9999,QRF,QRF,location-scale
+pe2_n5000,0.99,EGAM,GPD reg.,scale
+pe2_n5000,0.999,EGAM,GPD reg.,scale
+pe2_n5000,0.9999,EGAM,EGAM,scale
+pe3_n5000,0.99,EGAM,GPD reg.,scale
+pe3_n5000,0.999,EGAM,GPD reg.,scale
+pe3_n5000,0.9999,EGAM,GPD reg.,scale
+shape_d01_n1000,0.99,EGAM,EGAM,location-scale
+shape_d01_n1000,0.999,GPD reg.,GPD reg.,location-scale
+shape_d01_n1000,0.9999,GPD reg.,GPD reg.,location-scale
+shape_d01_n10000,0.99,EGAM,EGAM,location-scale
+shape_d01_n10000,0.999,EGAM,EGAM,location-scale
+shape_d01_n10000,0.9999,GBEX,GBEX,location-scale
+shape_d01_n5000,0.99,EGAM,EGAM,location-scale
+shape_d01_n5000,0.999,EGAM,EGAM,location-scale
+shape_d01_n5000,0.9999,EGAM,EGAM,location-scale
+shape_d02_n1000,0.99,EGAM,EGAM,location-scale
+shape_d02_n1000,0.999,EGAM,EGAM,location-scale
+shape_d02_n1000,0.9999,EGAM,EGAM,location-scale
+shape_d02_n10000,0.99,EGAM,EGAM,location-scale
+shape_d02_n10000,0.999,GBEX,GBEX,location-scale
+shape_d02_n10000,0.9999,GBEX,GBEX,location-scale
+shape_d02_n5000,0.99,EGAM,EGAM,location-scale
+shape_d02_n5000,0.999,GBEX,GBEX,location-scale
+shape_d02_n5000,0.9999,GBEX,GBEX,location-scale
+step_p10_n2000,0.99,ERF,Rel.-exc.,scale
+step_p10_n2000,0.999,Rel.-exc.,Rel.-exc.,scale
+step_p10_n2000,0.9999,Rel.-exc.,Rel.-exc.,scale
+step_p40_n2000,0.99,ERF,Rel.-exc.,scale
+step_p40_n2000,0.999,Rel.-exc.,Rel.-exc.,scale
+step_p40_n2000,0.9999,Rel.-exc.,Rel.-exc.,scale
+tail_frechet_n5000,0.99,GBEX,GBEX,location-scale
+tail_frechet_n5000,0.999,GBEX,GBEX,location-scale
+tail_frechet_n5000,0.9999,EGAM,EGAM,location-scale
+tail_normal_n5000,0.99,GBEX,GBEX,location-scale
+tail_normal_n5000,0.999,GBEX,GBEX,location-scale
+tail_normal_n5000,0.9999,EQRN,GBEX,location-scale

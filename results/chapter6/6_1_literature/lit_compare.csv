@@ -1,0 +1,54 @@
+paper,group,setting,method,run,measure,level,ours,paper_value,ratio,n_paper,tuning_paper
+pasche2024,pe,base_n5000,Semi-cond,oracle,rise,0.999,5.840096015674439,5.65,1.0336453125087501,5000,"separate validation sample of 2000 (our notes of 19.11.2026, supplement not re-checked)"
+pasche2024,pe,base_n5000,GBEX,oracle,rise,0.999,2.8745847976827417,4.0,0.7186461994206854,5000,"separate validation sample of 2000 (our notes of 19.11.2026, supplement not re-checked)"
+pasche2024,pe,base_n5000,EQRN,oracle,rise,0.999,3.3870649715708527,2.6,1.3027172967580203,5000,"separate validation sample of 2000 (our notes of 19.11.2026, supplement not re-checked)"
+pasche2024,pe,pe2_n5000,Semi-cond,oracle,rise,0.999,18.533834379038748,19.0,0.9754649673178288,5000,"separate validation sample of 2000 (our notes of 19.11.2026, supplement not re-checked)"
+pasche2024,pe,pe2_n5000,GBEX,oracle,rise,0.999,7.02077285757608,8.7,0.8069853859282852,5000,"separate validation sample of 2000 (our notes of 19.11.2026, supplement not re-checked)"
+pasche2024,pe,pe2_n5000,EQRN,oracle,rise,0.999,7.47428558145361,6.9,1.0832297944135665,5000,"separate validation sample of 2000 (our notes of 19.11.2026, supplement not re-checked)"
+pasche2024,pe,pe3_n5000,Semi-cond,oracle,rise,0.999,18.21742347491515,16.0,1.138588967182197,5000,"separate validation sample of 2000 (our notes of 19.11.2026, supplement not re-checked)"
+pasche2024,pe,pe3_n5000,GBEX,oracle,rise,0.999,6.634372866910088,12.8,0.5183103802273505,5000,"separate validation sample of 2000 (our notes of 19.11.2026, supplement not re-checked)"
+pasche2024,pe,pe3_n5000,EQRN,oracle,rise,0.999,7.358865689534498,8.4,0.8760554392302973,5000,"separate validation sample of 2000 (our notes of 19.11.2026, supplement not re-checked)"
+velthoen2023,vel,step_p40_n2000,Uncond,main,rmise,0.9995,4.797909461154288,5.0,0.9595818922308575,"2000, 5000",cross-validation within n
+velthoen2023,vel,step_p40_n2000,GBEX,main,rmise,0.9995,2.8836644378290597,3.3,0.8738377084330484,"2000, 5000",cross-validation within n
+velthoen2023,vel,step_p40_n2000,QRF,main,rmise,0.9995,6.6294939362503875,6.2,1.069273215524256,"2000, 5000",cross-validation within n
+velthoen2023,vel,base_n5000,Uncond,main,rmise,0.9995,8.169152261701038,8.7,0.9389830185863263,"2000, 5000",cross-validation within n
+velthoen2023,vel,base_n5000,GBEX,main,rmise,0.9995,5.3704116575061835,5.6,0.9590020816975329,"2000, 5000",cross-validation within n
+velthoen2023,vel,base_n5000,QRF,main,rmise,0.9995,9.618540387724416,9.6,1.00193129038796,"2000, 5000",cross-validation within n
+gnecco2024,gn1,step_p10_n2000,Semi-cond,main,rmise,0.999,3.519035103407916,3.7,0.9510905684886259,2000,repeated 5-fold cross-validation within n
+gnecco2024,gn1,step_p10_n2000,GBEX,main,rmise,0.999,2.203574823151639,2.38,0.9258717744334618,2000,repeated 5-fold cross-validation within n
+gnecco2024,gn1,step_p10_n2000,ERF,main,rmise,0.999,2.2475041917746292,2.35,0.956384762457289,2000,repeated 5-fold cross-validation within n
+gnecco2024,gn1,step_p10_n2000,QRF,main,rmise,0.999,4.738301329381914,4.85,0.9769693462643122,2000,repeated 5-fold cross-validation within n
+gnecco2024,gnD,gn1_n5000,Semi-cond,main,rise,0.9995,13.322252712724634,13.3,1.0016731362950853,5000,repeated 5-fold cross-validation within n
+gnecco2024,gnD,gn1_n5000,GBEX,main,rise,0.9995,4.735795267575393,6.5,0.7285838873192912,5000,repeated 5-fold cross-validation within n
+gnecco2024,gnD,gn1_n5000,ERF,main,rise,0.9995,6.481830258255963,5.7,1.1371632032028005,5000,repeated 5-fold cross-validation within n
+gnecco2024,gnD,gn1_n5000,QRF,main,rise,0.9995,10.387771590254768,12.8,0.8115446554886537,5000,repeated 5-fold cross-validation within n
+gnecco2024,gnD,gn2_n5000,Semi-cond,main,rise,0.9995,8.083615109685809,8.0,1.010451888710726,5000,repeated 5-fold cross-validation within n
+gnecco2024,gnD,gn2_n5000,GBEX,main,rise,0.9995,5.9760645572534035,6.3,0.9485816757545085,5000,repeated 5-fold cross-validation within n
+gnecco2024,gnD,gn2_n5000,ERF,main,rise,0.9995,6.838818797940334,6.8,1.0057086467559315,5000,repeated 5-fold cross-validation within n
+gnecco2024,gnD,gn2_n5000,QRF,main,rise,0.9995,10.990202854837639,12.3,0.8935124272225722,5000,repeated 5-fold cross-validation within n
+gnecco2024,gnD,gn3_n5000,Semi-cond,main,rise,0.9995,3.8923524574350483,3.8,1.024303278272381,5000,repeated 5-fold cross-validation within n
+gnecco2024,gnD,gn3_n5000,GBEX,main,rise,0.9995,2.89838801499007,3.0,0.9661293383300232,5000,repeated 5-fold cross-validation within n
+gnecco2024,gnD,gn3_n5000,ERF,main,rise,0.9995,3.3170719325928673,3.2,1.036584978935271,5000,repeated 5-fold cross-validation within n
+gnecco2024,gnD,gn3_n5000,QRF,main,rise,0.9995,4.990385340757299,5.4,0.9241454334735738,5000,repeated 5-fold cross-validation within n
+pasche2024,pe,base_n5000,EGAM,oracle,rise,0.999,3.1502050276755953,9.0,0.35002278085284394,5000,"separate validation sample of 2000 (our notes of 19.11.2026, supplement not re-checked)"
+pasche2024,pe,pe2_n5000,EGAM,oracle,rise,0.999,6.253480644171845,21.0,0.29778479257961166,5000,"separate validation sample of 2000 (our notes of 19.11.2026, supplement not re-checked)"
+pasche2024,pe,pe3_n5000,EGAM,oracle,rise,0.999,6.402151422443624,,,5000,"separate validation sample of 2000 (our notes of 19.11.2026, supplement not re-checked)"
+gnecco2024,gn1,step_p10_n2000,EGAM,main,rmise,0.999,2.562425131555017,2.95,0.8686186886627175,2000,repeated 5-fold cross-validation within n
+pasche2024,pe,base_n5000,EGAM s-xi,oracle,rise,0.999,5.393889182399849,9.0,0.5993210202666499,5000,"separate validation sample of 2000 (our notes of 19.11.2026, supplement not re-checked)"
+pasche2024,pe,pe2_n5000,EGAM s-xi,oracle,rise,0.999,13.173560658675019,21.0,0.6273124123178581,5000,"separate validation sample of 2000 (our notes of 19.11.2026, supplement not re-checked)"
+gnecco2024,gn1,step_p10_n2000,EGAM s-xi,main,rmise,0.999,15.383627095780755,2.95,5.214788846027374,2000,repeated 5-fold cross-validation within n
+pasche2024,pe,base_n5000,EQRN paper,oracle,rise,0.999,3.180964275376736,2.6,1.2234477982218215,5000,"separate validation sample of 2000 (our notes of 19.11.2026, supplement not re-checked)"
+pasche2024,pe,pe2_n5000,EQRN paper,oracle,rise,0.999,8.304086672113915,6.9,1.2034908220454947,5000,"separate validation sample of 2000 (our notes of 19.11.2026, supplement not re-checked)"
+pasche2024,pe,pe3_n5000,EQRN paper,oracle,rise,0.999,7.40845581247953,8.4,0.8819590252951821,5000,"separate validation sample of 2000 (our notes of 19.11.2026, supplement not re-checked)"
+gardes2025,gp,gp_frechet_n2000,ERF,main,symmed,0.999,0.35785979866014944,0.55,0.6506541793820898,2000,3-fold cross-validation within n
+gardes2025,gp,gp_frechet_n2000,EQRN,main,symmed,0.999,0.3005062304294068,0.52,0.5778965969796284,2000,3-fold cross-validation within n
+pasche2024,pe,base_n5000,GPD reg.,oracle,rise,0.999,3.0617263668060946,,,5000,"separate validation sample of 2000 (our notes of 19.11.2026, supplement not re-checked)"
+pasche2024,pe,pe2_n5000,GPD reg.,oracle,rise,0.999,6.060717213228005,,,5000,"separate validation sample of 2000 (our notes of 19.11.2026, supplement not re-checked)"
+pasche2024,pe,pe3_n5000,GPD reg.,oracle,rise,0.999,6.237688767020671,,,5000,"separate validation sample of 2000 (our notes of 19.11.2026, supplement not re-checked)"
+velthoen2023,vel,step_p40_n2000,GPD reg.,main,rmise,0.9995,4.534288691617455,,,"2000, 5000",cross-validation within n
+velthoen2023,vel,base_n5000,GPD reg.,main,rmise,0.9995,5.5058385046632115,,,"2000, 5000",cross-validation within n
+gnecco2024,gn1,step_p10_n2000,GPD reg.,main,rmise,0.999,2.371195051568371,,,2000,repeated 5-fold cross-validation within n
+gnecco2024,gnD,gn1_n5000,GPD reg.,main,rise,0.9995,5.52962216811639,,,5000,repeated 5-fold cross-validation within n
+gnecco2024,gnD,gn2_n5000,GPD reg.,main,rise,0.9995,5.876184758700987,,,5000,repeated 5-fold cross-validation within n
+gnecco2024,gnD,gn3_n5000,GPD reg.,main,rise,0.9995,2.9191671736149627,,,5000,repeated 5-fold cross-validation within n
+gardes2025,gp,gp_frechet_n2000,GPD reg.,main,symmed,0.999,0.22146027023294607,,,2000,3-fold cross-validation within n

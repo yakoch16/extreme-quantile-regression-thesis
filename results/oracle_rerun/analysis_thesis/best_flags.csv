@@ -1,0 +1,172 @@
+setting,block,level,best_rel_err,best_RISE,RISE_differs,class_of_rel_err_best_under_RISE,class_of_RISE_best_under_rel_err
+E1_n1000,2,0.99,Semi-cond,Semi-cond,False,best,best
+E1_n1000,2,0.999,Semi-cond,Semi-cond,False,best,best
+E1_n1000,2,0.9999,Semi-cond,Semi-cond,False,best,best
+E1_n5000,2,0.99,Semi-cond,Semi-cond,False,best,best
+E1_n5000,2,0.999,Semi-cond,Semi-cond,False,best,best
+E1_n5000,2,0.9999,Semi-cond,Semi-cond,False,best,best
+E2_n1000,2,0.99,GBEX,ERF,True,worse,inconclusive
+E2_n1000,2,0.999,GBEX,GBEX,False,best,best
+E2_n1000,2,0.9999,GBEX,GBEX,False,best,best
+E2_n5000,2,0.99,EGAM,EGAM,False,best,best
+E2_n5000,2,0.999,EGAM,EGAM,False,best,best
+E2_n5000,2,0.9999,GBEX,GBEX,False,best,best
+E3_S01_n1000,3,0.99,Semi-cond,Semi-cond,False,best,best
+E3_S01_n1000,3,0.999,Semi-cond,Semi-cond,False,best,best
+E3_S01_n1000,3,0.9999,Semi-cond,Semi-cond,False,best,best
+E3_S01_n5000,3,0.99,GBEX,Semi-cond,True,tie,inconclusive
+E3_S01_n5000,3,0.999,Semi-cond,Semi-cond,False,best,best
+E3_S01_n5000,3,0.9999,Semi-cond,Semi-cond,False,best,best
+E3_S02_n1000,3,0.99,ERF,Semi-cond,True,inconclusive,worse
+E3_S02_n1000,3,0.999,Uncond,Semi-cond,True,worse,tie
+E3_S02_n1000,3,0.9999,Uncond,Semi-cond,True,inconclusive,inconclusive
+E3_S02_n5000,3,0.99,GBEX,GBEX,False,best,best
+E3_S02_n5000,3,0.999,GBEX,GBEX,False,best,best
+E3_S02_n5000,3,0.9999,Semi-cond,GBEX,True,worse,worse
+E3_S08_n1000,3,0.99,GBEX,GBEX,False,best,best
+E3_S08_n1000,3,0.999,GBEX,GBEX,False,best,best
+E3_S08_n1000,3,0.9999,QRF,EGAM,True,worse,inconclusive
+E3_S08_n5000,3,0.99,GBEX,GBEX,False,best,best
+E3_S08_n5000,3,0.999,GBEX,GBEX,False,best,best
+E3_S08_n5000,3,0.9999,EQRN,EGAM,True,worse,worse
+E3_n1000,2,0.99,ERF,ERF,False,best,best
+E3_n1000,2,0.999,GBEX,GBEX,False,best,best
+E3_n1000,2,0.9999,GPD reg.,GBEX,True,tie,inconclusive
+E3_n5000,2,0.99,GBEX,GBEX,False,best,best
+E3_n5000,2,0.999,GBEX,GBEX,False,best,best
+E3_n5000,2,0.9999,GBEX,GBEX,False,best,best
+E3_rho1_n1000,3,0.99,ERF,ERF,False,best,best
+E3_rho1_n1000,3,0.999,GBEX,GBEX,False,best,best
+E3_rho1_n1000,3,0.9999,Uncond,Uncond,False,best,best
+E3_rho1_n5000,3,0.99,ERF,ERF,False,best,best
+E3_rho1_n5000,3,0.999,GBEX,GBEX,False,best,best
+E3_rho1_n5000,3,0.9999,GBEX,GBEX,False,best,best
+E4_n1000,2,0.99,GPD reg.,Rel.-exc.,True,worse,tie
+E4_n1000,2,0.999,GPD reg.,Rel.-exc.,True,tie,worse
+E4_n1000,2,0.9999,GPD reg.,Rel.-exc.,True,worse,worse
+E4_n5000,2,0.99,GPD reg.,GPD reg.,False,best,best
+E4_n5000,2,0.999,GBEX,GBEX,False,best,best
+E4_n5000,2,0.9999,GBEX,GBEX,False,best,best
+L1_n1000,2,0.99,Uncond,Uncond,False,best,best
+L1_n1000,2,0.999,Uncond,Uncond,False,best,best
+L1_n1000,2,0.9999,Uncond,Uncond,False,best,best
+L1_n5000,2,0.99,Uncond,Uncond,False,best,best
+L1_n5000,2,0.999,Semi-cond,Semi-cond,False,best,best
+L1_n5000,2,0.9999,Uncond,Uncond,False,best,best
+L2_n1000,2,0.99,Rel.-exc.,Rel.-exc.,False,best,best
+L2_n1000,2,0.999,Rel.-exc.,Rel.-exc.,False,best,best
+L2_n1000,2,0.9999,Rel.-exc.,Rel.-exc.,False,best,best
+L2_n5000,2,0.99,Rel.-exc.,Rel.-exc.,False,best,best
+L2_n5000,2,0.999,Rel.-exc.,Rel.-exc.,False,best,best
+L2_n5000,2,0.9999,GBEX,Rel.-exc.,True,inconclusive,inconclusive
+L3_n1000,2,0.99,Rel.-exc.,Rel.-exc.,False,best,best
+L3_n1000,2,0.999,Rel.-exc.,Rel.-exc.,False,best,best
+L3_n1000,2,0.9999,Rel.-exc.,Rel.-exc.,False,best,best
+L3_n5000,2,0.99,Rel.-exc.,Rel.-exc.,False,best,best
+L3_n5000,2,0.999,Rel.-exc.,Rel.-exc.,False,best,best
+L3_n5000,2,0.9999,GBEX,Rel.-exc.,True,inconclusive,inconclusive
+L4_n1000,2,0.99,Rel.-exc.,Rel.-exc.,False,best,best
+L4_n1000,2,0.999,Rel.-exc.,Rel.-exc.,False,best,best
+L4_n1000,2,0.9999,Rel.-exc.,Rel.-exc.,False,best,best
+L4_n5000,2,0.99,Rel.-exc.,Rel.-exc.,False,best,best
+L4_n5000,2,0.999,Rel.-exc.,Rel.-exc.,False,best,best
+L4_n5000,2,0.9999,GBEX,Rel.-exc.,True,worse,inconclusive
+R1_n1000,6,0.99,ERF,ERF,False,best,best
+R1_n1000,6,0.999,ERF,GBEX,True,inconclusive,inconclusive
+R1_n1000,6,0.9999,GBEX,GBEX,False,best,best
+R1_n5000,6,0.99,ERF,ERF,False,best,best
+R1_n5000,6,0.999,GBEX,GBEX,False,best,best
+R1_n5000,6,0.9999,GBEX,GBEX,False,best,best
+R2_n1000,6,0.99,GBEX,ERF,True,worse,tie
+R2_n1000,6,0.999,EGAM,Uncond,True,worse,tie
+R2_n1000,6,0.9999,Uncond,Uncond,False,best,best
+R2_n5000,6,0.99,ERF,ERF,False,best,best
+R2_n5000,6,0.999,ERF,GBEX,True,tie,tie
+R2_n5000,6,0.9999,Uncond,GBEX,True,worse,tie
+base_n5000,1,0.99,GPD reg.,GPD reg.,False,best,best
+base_n5000,1,0.999,GPD reg.,GBEX,True,worse,inconclusive
+base_n5000,1,0.9999,GBEX,GBEX,False,best,best
+dim_d6_n5000,4,0.99,GBEX,GBEX,False,best,best
+dim_d6_n5000,4,0.999,GBEX,GBEX,False,best,best
+dim_d6_n5000,4,0.9999,GBEX,GBEX,False,best,best
+dim_p100_n5000,4,0.99,GBEX,GBEX,False,best,best
+dim_p100_n5000,4,0.999,GBEX,GBEX,False,best,best
+dim_p100_n5000,4,0.9999,GBEX,GBEX,False,best,best
+dim_p30_n5000,4,0.99,GBEX,ERF,True,worse,worse
+dim_p30_n5000,4,0.999,GBEX,GBEX,False,best,best
+dim_p30_n5000,4,0.9999,GBEX,GBEX,False,best,best
+gn1_n5000,1,0.99,GPD reg.,GPD reg.,False,best,best
+gn1_n5000,1,0.999,EGAM,GBEX,True,worse,worse
+gn1_n5000,1,0.9999,GPD reg.,GBEX,True,worse,inconclusive
+gn2_n5000,1,0.99,GPD reg.,GPD reg.,False,best,best
+gn2_n5000,1,0.999,EGAM,GPD reg.,True,tie,tie
+gn2_n5000,1,0.9999,GPD reg.,GBEX,True,worse,worse
+gn3_n5000,1,0.99,GPD reg.,GPD reg.,False,best,best
+gn3_n5000,1,0.999,GPD reg.,GPD reg.,False,best,best
+gn3_n5000,1,0.9999,GPD reg.,GBEX,True,worse,worse
+gp_frechet_n2000,1,0.99,GPD reg.,GPD reg.,False,best,best
+gp_frechet_n2000,1,0.999,GPD reg.,GPD reg.,False,best,best
+gp_frechet_n2000,1,0.9999,GPD reg.,GPD reg.,False,best,best
+ncurve_E2_n10000,5,0.99,EGAM,EGAM,False,best,best
+ncurve_E2_n10000,5,0.999,EGAM,EGAM,False,best,best
+ncurve_E2_n10000,5,0.9999,GBEX,GBEX,False,best,best
+ncurve_E2_n2000,5,0.99,EGAM,EGAM,False,best,best
+ncurve_E2_n2000,5,0.999,EGAM,EGAM,False,best,best
+ncurve_E2_n2000,5,0.9999,GBEX,GBEX,False,best,best
+ncurve_E2_n500,5,0.99,ERF,ERF,False,best,best
+ncurve_E2_n500,5,0.999,GPD reg.,ERF,True,inconclusive,inconclusive
+ncurve_E2_n500,5,0.9999,GPD reg.,Uncond,True,inconclusive,inconclusive
+ncurve_E3_n10000,5,0.99,GBEX,GBEX,False,best,best
+ncurve_E3_n10000,5,0.999,GBEX,GBEX,False,best,best
+ncurve_E3_n10000,5,0.9999,GBEX,GBEX,False,best,best
+ncurve_E3_n2000,5,0.99,GBEX,GBEX,False,best,best
+ncurve_E3_n2000,5,0.999,GBEX,GBEX,False,best,best
+ncurve_E3_n2000,5,0.9999,GBEX,GBEX,False,best,best
+ncurve_E3_n500,5,0.99,ERF,ERF,False,best,best
+ncurve_E3_n500,5,0.999,EQRN,GPD reg.,True,inconclusive,inconclusive
+ncurve_E3_n500,5,0.9999,QRF,GPD reg.,True,inconclusive,worse
+pe2_n5000,1,0.99,GPD reg.,GPD reg.,False,best,best
+pe2_n5000,1,0.999,GPD reg.,GPD reg.,False,best,best
+pe2_n5000,1,0.9999,EGAM,GBEX,True,worse,inconclusive
+pe3_n5000,1,0.99,GPD reg.,GPD reg.,False,best,best
+pe3_n5000,1,0.999,GPD reg.,GPD reg.,False,best,best
+pe3_n5000,1,0.9999,GPD reg.,GBEX,True,worse,inconclusive
+shape_d001_n1000,7,0.99,GBEX,ERF,True,worse,inconclusive
+shape_d001_n1000,7,0.999,GPD reg.,GBEX,True,inconclusive,inconclusive
+shape_d001_n1000,7,0.9999,GPD reg.,GBEX,True,inconclusive,inconclusive
+shape_d001_n10000,7,0.99,EGAM,EGAM,False,best,best
+shape_d001_n10000,7,0.999,EGAM,EGAM,False,best,best
+shape_d001_n10000,7,0.9999,GBEX,GBEX,False,best,best
+shape_d001_n5000,7,0.99,EGAM,EGAM,False,best,best
+shape_d001_n5000,7,0.999,EGAM,EGAM,False,best,best
+shape_d001_n5000,7,0.9999,GBEX,GBEX,False,best,best
+shape_d01_n1000,7,0.99,EGAM,ERF,True,worse,worse
+shape_d01_n1000,7,0.999,GPD reg.,GPD reg.,False,best,best
+shape_d01_n1000,7,0.9999,GPD reg.,GPD reg.,False,best,best
+shape_d01_n10000,7,0.99,EGAM,EGAM,False,best,best
+shape_d01_n10000,7,0.999,EGAM,GBEX,True,worse,tie
+shape_d01_n10000,7,0.9999,GBEX,GBEX,False,best,best
+shape_d01_n5000,7,0.99,EGAM,EGAM,False,best,best
+shape_d01_n5000,7,0.999,EGAM,EGAM,False,best,best
+shape_d01_n5000,7,0.9999,EGAM,GBEX,True,worse,inconclusive
+shape_d02_n1000,7,0.99,EGAM,EGAM,False,best,best
+shape_d02_n1000,7,0.999,EGAM,EGAM,False,best,best
+shape_d02_n1000,7,0.9999,EGAM,GPD reg.,True,worse,worse
+shape_d02_n10000,7,0.99,EGAM,EGAM,False,best,best
+shape_d02_n10000,7,0.999,GBEX,GBEX,False,best,best
+shape_d02_n10000,7,0.9999,GBEX,GBEX,False,best,best
+shape_d02_n5000,7,0.99,EGAM,EGAM,False,best,best
+shape_d02_n5000,7,0.999,GBEX,GBEX,False,best,best
+shape_d02_n5000,7,0.9999,GBEX,GBEX,False,best,best
+step_p10_n2000,1,0.99,Rel.-exc.,Rel.-exc.,False,best,best
+step_p10_n2000,1,0.999,Rel.-exc.,Rel.-exc.,False,best,best
+step_p10_n2000,1,0.9999,Rel.-exc.,Rel.-exc.,False,best,best
+step_p40_n2000,1,0.99,Rel.-exc.,Rel.-exc.,False,best,best
+step_p40_n2000,1,0.999,Rel.-exc.,Rel.-exc.,False,best,best
+step_p40_n2000,1,0.9999,Rel.-exc.,Rel.-exc.,False,best,best
+tail_frechet_n5000,4,0.99,GBEX,GBEX,False,best,best
+tail_frechet_n5000,4,0.999,GBEX,GBEX,False,best,best
+tail_frechet_n5000,4,0.9999,EGAM,GBEX,True,inconclusive,worse
+tail_normal_n5000,4,0.99,GBEX,GBEX,False,best,best
+tail_normal_n5000,4,0.999,GBEX,GBEX,False,best,best
+tail_normal_n5000,4,0.9999,GBEX,GBEX,False,best,best

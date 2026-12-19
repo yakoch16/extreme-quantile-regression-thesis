@@ -1,0 +1,23 @@
+# Conda environment for the thesis code.
+#   conda env create -f environment.yml
+#   conda activate evt-thesis
+#   Rscript r/install_packages.R        # R packages: grf, evgam, gbex, erf, EQRN (+ torch backend)
+# The exact package versions of the simulation runs are listed in results/run_environment/.
+name: evt-thesis
+channels:
+  - conda-forge
+dependencies:
+  - python=3.11
+  - numpy
+  - scipy
+  - pandas
+  - matplotlib
+  - scikit-learn
+  - pytest
+  - r-base=4.4
+  - r-grf
+  - r-jsonlite
+  - r-remotes
+  - pip
+  - pip:
+      - -e .

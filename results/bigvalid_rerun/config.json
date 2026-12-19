@@ -1,0 +1,18 @@
+{
+ "tau0": 0.8,
+ "threshold": "estimated",
+ "u_feature": true,
+ "candidates": true,
+ "erf_kappa5": true,
+ "data_budget": "train+valid",
+ "save_pred": "all",
+ "big_valid": 20000,
+ "refit": true,
+ "design": "2026-12-03",
+ "methods": [
+  "eqrn",
+  "gbex"
+ ],
+ "reference_block1": false,
+ "quick": false
+}

@@ -1,0 +1,48 @@
+Threshold: true  (errors from results/oracle_rerun), alpha = 0.05, 100 replications per setting
+
+Per setting: rejection rate, median b, and share of replications in which gbex has a smaller relative error than evgam
+                                reject     b  gbex_wins_0.99  gm_ratio_0.99  gbex_wins_0.999  gm_ratio_0.999  gbex_wins_0.9999  gm_ratio_0.9999
+group          setting                                                                                                                         
+location-scale E1_n5000           1.00 -0.03            0.94           0.39             0.89            0.54              0.83             0.77
+               E2_n1000           1.00  0.03            0.67           0.95             0.70            0.88              0.80             0.71
+               E2_n5000           1.00 -0.00            0.08           1.31             0.31            1.24              0.68             0.84
+               E3_S01_n5000       1.00 -0.00            0.89           0.79             0.86            0.79              0.85             0.86
+               E3_S02_n5000       1.00  0.02            0.89           0.83             0.86            0.84              0.86             0.85
+               E3_S08_n5000       1.00  0.06            1.00           0.41             0.96            0.49              0.90             0.56
+               E3_n1000           1.00  0.00            0.78           0.85             0.54            0.98              0.51             1.03
+               E3_n5000           1.00  0.05            0.99           0.66             0.94            0.74              0.86             0.77
+               E3_rho1_n5000      1.00  0.04            0.99           0.76             0.95            0.75              0.91             0.77
+               shape_d02_n5000    1.00 -0.01            0.17           1.14             0.83            0.83              0.88             0.76
+scale          L1_n5000           0.05  0.01            0.98           0.42             0.86            0.58              0.83             0.80
+               L2_n5000           0.03  0.15            0.14           1.30             0.40            1.19              0.78             0.74
+               L3_n5000           0.06  1.00            0.18           1.21             0.45            1.08              0.78             0.69
+               L4_n5000           0.09  0.99            0.23           1.22             0.45            1.15              0.81             0.68
+               base_n5000         0.81  0.99            0.23           1.16             0.45            1.01              0.56             0.95
+               gn1_n5000          0.77  0.98            0.09           1.26             0.35            1.15              0.48             1.06
+               pe2_n5000          0.84  1.00            0.18           1.23             0.42            1.11              0.50             1.04
+               pe3_n5000          0.82  1.00            0.07           1.30             0.36            1.12              0.50             1.04
+               step_p10_n2000     0.07  0.96            0.43           1.04             0.51            0.96              0.74             0.77
+
+gm_ratio = geometric mean of rel_err(gbex) / rel_err(evgam) over these replications (< 1: gbex better).
+
+Per replication: share in which gbex beats evgam, by test verdict
+tau = 0.99:
+        mean  size
+reject            
+False   0.35   546
+True    0.59  1354
+tau = 0.999:
+        mean  size
+reject            
+False   0.52   546
+True    0.68  1354
+tau = 0.9999:
+        mean  size
+reject            
+False   0.76   546
+True    0.73  1354
+
+Rejection rate by group:
+group
+location-scale    1.00
+scale             0.39

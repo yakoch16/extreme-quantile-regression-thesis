@@ -1,0 +1,67 @@
+Rule of 03.12.2026 (levels 0.999, 0.9999): median of the 90 ratios without / with = 1.006  (> 1.05 keep, < 0.95 remove, otherwise keep)
+All three levels: median of the 135 ratios = 1.006
+
+Median ratio by level and method, and number of ratios whose 95 % interval excludes 1:
+method  GPD reg.   EGAM   GBEX    ERF   EQRN    all  above 1  below 1
+level                                                                
+0.99       1.105  1.010  1.005  0.998  1.017  1.010       19        6
+0.999      1.058  1.000  1.001  1.026  1.006  1.006       20        6
+0.9999     1.002  1.001  1.005  1.026  1.008  1.005       17        5
+
+Ratio without / with (relative error; > 1: the input helps):
+level               0.99                            0.999                           0.9999                        
+method          GPD reg.  EGAM  GBEX   ERF  EQRN GPD reg.  EGAM  GBEX   ERF  EQRN GPD reg.  EGAM  GBEX   ERF  EQRN
+setting                                                                                                           
+base_n5000          1.83  1.66  1.12  1.26  0.88     1.85  1.61  1.05  1.25  0.96     1.61  1.38  1.00  1.22  1.01
+pe2_n5000           1.73  1.74  1.37  1.24  1.67     1.95  1.98  1.42  1.32  1.78     2.15  2.17  1.45  1.40  1.85
+step_p40_n2000      1.11  1.01  1.00  1.09  1.19     1.06  0.99  0.98  1.03  1.12     0.98  0.97  1.01  1.03  1.04
+L4_n1000            1.24  1.06  1.02  1.05  1.14     1.37  1.08  1.02  1.06  1.18     1.32  1.06  1.01  1.05  1.18
+L4_n5000            2.14  1.53  1.01  0.99  1.18     2.74  1.63  1.05  1.09  1.23     2.42  1.32  1.06  1.11  1.20
+E2_n5000            0.99  0.98  1.00  0.97  0.99     0.99  0.98  1.00  0.95  0.97     0.99  0.99  1.02  0.97  0.96
+E3_n1000            1.00  0.99  1.01  0.96  0.97     1.00  0.99  1.00  0.95  0.94     0.99  0.98  0.99  0.93  0.92
+E3_n5000            1.00  1.00  0.99  0.89  1.02     1.00  1.00  0.99  0.86  1.01     1.00  0.99  0.99  0.89  1.00
+shape_d02_n5000     1.00  1.00  0.99  1.00  0.99     1.00  1.00  0.98  1.00  0.97     1.00  1.00  0.97  1.00  0.96
+
+Best method (lowest geometric mean) with / without the input:
+rel_err: same best method in 15 of 27 cells
+level            0.99                 0.999                0.9999           
+input            with    without       with    without       with    without
+setting                                                                     
+base_n5000       GBEX       EQRN       EGAM       EQRN       EGAM       GBEX
+pe2_n5000        EGAM  Rel.-exc.       EGAM  Rel.-exc.       EGAM  Rel.-exc.
+step_p40_n2000    ERF        ERF  Rel.-exc.  Rel.-exc.  Rel.-exc.  Rel.-exc.
+L4_n1000         EGAM       GBEX       EGAM       EGAM   GPD reg.  Rel.-exc.
+L4_n5000         EGAM        ERF   GPD reg.  Rel.-exc.  Rel.-exc.  Rel.-exc.
+E2_n5000         EGAM       EGAM       EGAM       EGAM       GBEX       GBEX
+E3_n1000         GBEX        ERF       GBEX       GBEX   GPD reg.   GPD reg.
+E3_n5000         GBEX        ERF       GBEX       GBEX       GBEX       GBEX
+shape_d02_n5000  EGAM       EGAM       GBEX       GBEX       GBEX       GBEX
+
+sym_rel_err: same best method in 16 of 27 cells
+level            0.99              0.999                0.9999           
+input            with without       with    without       with    without
+setting                                                                  
+base_n5000       EGAM    EQRN       EGAM       EQRN       EQRN       GBEX
+pe2_n5000        GBEX     ERF       EGAM  Rel.-exc.       EGAM  Rel.-exc.
+step_p40_n2000    ERF     ERF  Rel.-exc.  Rel.-exc.  Rel.-exc.  Rel.-exc.
+L4_n1000         EGAM    EGAM   GPD reg.       GBEX  Rel.-exc.  Rel.-exc.
+L4_n5000         EGAM     ERF   GPD reg.  Rel.-exc.  Rel.-exc.  Rel.-exc.
+E2_n5000         EGAM    EGAM       EGAM       EGAM       GBEX       GBEX
+E3_n1000          ERF     ERF       GBEX        ERF       GBEX       GBEX
+E3_n5000         GBEX     ERF       GBEX       GBEX       GBEX       GBEX
+shape_d02_n5000  EGAM    EGAM       GBEX       GBEX       GBEX       GBEX
+
+RISE: same best method in 18 of 27 cells
+level            0.99                 0.999                0.9999           
+input            with    without       with    without       with    without
+setting                                                                     
+base_n5000       GBEX       EQRN       GBEX       EQRN       GBEX       GBEX
+pe2_n5000        GBEX  Rel.-exc.       EGAM  Rel.-exc.       EGAM  Rel.-exc.
+step_p40_n2000    ERF        ERF  Rel.-exc.  Rel.-exc.  Rel.-exc.  Rel.-exc.
+L4_n1000          ERF        ERF       GBEX  Rel.-exc.  Rel.-exc.  Rel.-exc.
+L4_n5000          ERF        ERF       EGAM  Rel.-exc.       GBEX       GBEX
+E2_n5000         EGAM       EGAM       EGAM       EGAM       GBEX       GBEX
+E3_n1000          ERF        ERF       GBEX       GBEX       GBEX   GPD reg.
+E3_n5000         GBEX        ERF       GBEX       GBEX       GBEX       GBEX
+shape_d02_n5000  EGAM       EGAM       GBEX       GBEX       GBEX       GBEX
+
