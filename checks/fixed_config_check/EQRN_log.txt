@@ -1,0 +1,198 @@
+
+################ EQRN: 17 eligible fixed configs (of 24), 38 restricted rules
+        metric              rule  med_ratio  mean_ratio  better  worse                   worst
+  rel_err_0.99 reference default      1.012       1.017       7     15     E3_rho1_n5000 x1.19
+ rel_err_0.999 reference default      1.009       1.011       6     12 tail_normal_n5000 x1.19
+rel_err_0.9999 reference default      0.996       1.002       7      9 tail_normal_n5000 x1.27
+   RISE_0.9999 reference default      0.984       0.980       9      3 tail_normal_n5000 x1.17
+      pool         metric    select         rule         eval  med_ratio  mean_ratio  better  worse                   worst  fam_p  fam_mean_ratio  n_distinct
+     fixed   rel_err_0.99 per-level       global    hindsight      1.002       1.014       7     13     E3_rho1_n5000 x1.19    NaN             NaN         NaN
+     fixed   rel_err_0.99 per-level       global         LOFO      1.002       1.014       7     13     E3_rho1_n5000 x1.19  0.432           1.008         2.0
+     fixed   rel_err_0.99 per-level       global LO-coarse(3)      1.007       1.019       5     15     E3_rho1_n5000 x1.19  0.171           1.016         2.0
+     fixed   rel_err_0.99 per-level   by n-group    hindsight      0.994       1.000      15     13      E3_S08_n1000 x1.15    NaN             NaN         NaN
+     fixed   rel_err_0.99 per-level   by n-group         LOFO      1.002       1.013      13     17     E3_rho1_n5000 x1.19  0.621           1.006         5.0
+     fixed   rel_err_0.99 per-level   by n-group LO-coarse(3)      0.999       1.010      11     15     E3_rho1_n5000 x1.19  0.730           1.004         5.0
+     fixed   rel_err_0.99 per-level by n (exact)    hindsight      0.988       0.997      16     10      E3_S08_n1000 x1.15    NaN             NaN         NaN
+     fixed   rel_err_0.99   pooled3       global    hindsight      0.988       1.029      15     13 tail_normal_n5000 x1.48    NaN             NaN         NaN
+     fixed   rel_err_0.99   pooled3       global         LOFO      0.988       1.029      15     13 tail_normal_n5000 x1.48  0.436           1.019         1.0
+     fixed   rel_err_0.99   pooled3       global LO-coarse(3)      0.988       1.029      15     13 tail_normal_n5000 x1.48  0.436           1.019         1.0
+     fixed   rel_err_0.99   pooled3   by n-group    hindsight      0.999       1.003      10     12      E3_S08_n1000 x1.15    NaN             NaN         NaN
+     fixed   rel_err_0.99   pooled3   by n-group         LOFO      1.004       1.009      10     14     E3_rho1_n5000 x1.19  0.896           1.001         5.0
+     fixed   rel_err_0.99   pooled3   by n-group LO-coarse(3)      1.001       1.009      12     15     E3_rho1_n5000 x1.19  0.898           1.001         4.0
+     fixed   rel_err_0.99   pooled3 by n (exact)    hindsight      0.999       1.002      11     12      E3_S08_n1000 x1.15    NaN             NaN         NaN
+     fixed  rel_err_0.999 per-level       global    hindsight      0.967       0.987      22     10 tail_normal_n5000 x1.85    NaN             NaN         NaN
+     fixed  rel_err_0.999 per-level       global         LOFO      0.967       0.987      22     10 tail_normal_n5000 x1.85  0.539           0.978         1.0
+     fixed  rel_err_0.999 per-level       global LO-coarse(3)      0.967       0.987      22     10 tail_normal_n5000 x1.85  0.539           0.978         1.0
+     fixed  rel_err_0.999 per-level   by n-group    hindsight      0.958       0.957      25     10 tail_normal_n5000 x1.26    NaN             NaN         NaN
+     fixed  rel_err_0.999 per-level   by n-group         LOFO      0.967       0.969      22     13 tail_normal_n5000 x1.26  0.087           0.955         5.0
+     fixed  rel_err_0.999 per-level   by n-group LO-coarse(3)      0.987       0.970      19     11 tail_normal_n5000 x1.26  0.110           0.966         4.0
+     fixed  rel_err_0.999 per-level by n (exact)    hindsight      0.958       0.956      24     10 tail_normal_n5000 x1.26    NaN             NaN         NaN
+     fixed  rel_err_0.999   pooled3       global    hindsight      0.967       0.987      22     10 tail_normal_n5000 x1.85    NaN             NaN         NaN
+     fixed  rel_err_0.999   pooled3       global         LOFO      0.967       0.987      22     10 tail_normal_n5000 x1.85  0.539           0.978         1.0
+     fixed  rel_err_0.999   pooled3       global LO-coarse(3)      0.967       0.987      22     10 tail_normal_n5000 x1.85  0.539           0.978         1.0
+     fixed  rel_err_0.999   pooled3   by n-group    hindsight      0.958       0.957      25     10 tail_normal_n5000 x1.26    NaN             NaN         NaN
+     fixed  rel_err_0.999   pooled3   by n-group         LOFO      0.967       0.969      22     13 tail_normal_n5000 x1.26  0.094           0.956         5.0
+     fixed  rel_err_0.999   pooled3   by n-group LO-coarse(3)      0.968       0.971      23     14 tail_normal_n5000 x1.26  0.098           0.959         4.0
+     fixed  rel_err_0.999   pooled3 by n (exact)    hindsight      0.958       0.956      24     10 tail_normal_n5000 x1.26    NaN             NaN         NaN
+     fixed rel_err_0.9999 per-level       global    hindsight      0.965       0.966      20      6 tail_normal_n5000 x2.20    NaN             NaN         NaN
+     fixed rel_err_0.9999 per-level       global         LOFO      0.965       0.966      20      6 tail_normal_n5000 x2.20  0.435           0.967         1.0
+     fixed rel_err_0.9999 per-level       global LO-coarse(3)      0.965       0.966      20      6 tail_normal_n5000 x2.20  0.435           0.967         1.0
+     fixed rel_err_0.9999 per-level   by n-group    hindsight      0.945       0.935      23      6 tail_normal_n5000 x1.38    NaN             NaN         NaN
+     fixed rel_err_0.9999 per-level   by n-group         LOFO      0.950       0.938      22      7 tail_normal_n5000 x1.38  0.043           0.937         5.0
+     fixed rel_err_0.9999 per-level   by n-group LO-coarse(3)      0.945       0.938      23      7 tail_normal_n5000 x1.38  0.038           0.936         4.0
+     fixed rel_err_0.9999 per-level by n (exact)    hindsight      0.938       0.935      27      6 tail_normal_n5000 x1.38    NaN             NaN         NaN
+     fixed rel_err_0.9999   pooled3       global    hindsight      0.965       0.966      20      6 tail_normal_n5000 x2.20    NaN             NaN         NaN
+     fixed rel_err_0.9999   pooled3       global         LOFO      0.965       0.966      20      6 tail_normal_n5000 x2.20  0.435           0.967         1.0
+     fixed rel_err_0.9999   pooled3       global LO-coarse(3)      0.965       0.966      20      6 tail_normal_n5000 x2.20  0.435           0.967         1.0
+     fixed rel_err_0.9999   pooled3   by n-group    hindsight      0.938       0.935      27      6 tail_normal_n5000 x1.38    NaN             NaN         NaN
+     fixed rel_err_0.9999   pooled3   by n-group         LOFO      0.957       0.949      23      9 tail_normal_n5000 x1.38  0.051           0.940         5.0
+     fixed rel_err_0.9999   pooled3   by n-group LO-coarse(3)      0.958       0.951      22      9 tail_normal_n5000 x1.38  0.052           0.944         4.0
+     fixed rel_err_0.9999   pooled3 by n (exact)    hindsight      0.938       0.935      26      6 tail_normal_n5000 x1.38    NaN             NaN         NaN
+     fixed    RISE_0.9999 per-level       global    hindsight      0.967       0.964      17      5 tail_normal_n5000 x1.69    NaN             NaN         NaN
+     fixed    RISE_0.9999 per-level       global         LOFO      0.967       0.964      17      5 tail_normal_n5000 x1.69  0.220           0.964         1.0
+     fixed    RISE_0.9999 per-level       global LO-coarse(3)      0.967       0.964      17      5 tail_normal_n5000 x1.69  0.220           0.964         1.0
+     fixed    RISE_0.9999 per-level   by n-group    hindsight      0.944       0.937      23      2 tail_normal_n5000 x1.42    NaN             NaN         NaN
+     fixed    RISE_0.9999 per-level   by n-group         LOFO      0.952       0.942      19      2 tail_normal_n5000 x1.42  0.047           0.943         6.0
+     fixed    RISE_0.9999 per-level   by n-group LO-coarse(3)      0.955       0.944      20      3 tail_normal_n5000 x1.42  0.066           0.949         4.0
+     fixed    RISE_0.9999 per-level by n (exact)    hindsight      0.944       0.937      23      2 tail_normal_n5000 x1.42    NaN             NaN         NaN
+restricted   rel_err_0.99 per-level       global    hindsight      0.998       0.999       1      1     E3_rho1_n5000 x1.03    NaN             NaN         NaN
+restricted   rel_err_0.99 per-level       global         LOFO      1.000       1.002       0      2     E3_rho1_n5000 x1.05  0.991           1.000         2.0
+restricted   rel_err_0.99 per-level       global LO-coarse(3)      1.001       1.005       1      6    step_p40_n2000 x1.08  0.242           1.005         3.0
+restricted   rel_err_0.99 per-level   by n-group    hindsight      0.990       0.986      20      4      E3_S08_n1000 x1.14    NaN             NaN         NaN
+restricted   rel_err_0.99 per-level   by n-group         LOFO      0.991       0.988      19      4      E3_S08_n1000 x1.14  0.009           0.982         4.0
+restricted   rel_err_0.99 per-level   by n-group LO-coarse(3)      0.996       0.990      13      4      E3_S08_n1000 x1.14  0.048           0.985         6.0
+restricted   rel_err_0.99 per-level by n (exact)    hindsight      0.987       0.986      21      4      E3_S08_n1000 x1.14    NaN             NaN         NaN
+restricted   rel_err_0.99   pooled3       global    hindsight      0.984       1.027      18     13 tail_normal_n5000 x1.42    NaN             NaN         NaN
+restricted   rel_err_0.99   pooled3       global         LOFO      0.984       1.027      18     13 tail_normal_n5000 x1.42  0.433           1.018         1.0
+restricted   rel_err_0.99   pooled3       global LO-coarse(3)      0.997       1.031      12     13 tail_normal_n5000 x1.42  0.237           1.026         2.0
+restricted   rel_err_0.99   pooled3   by n-group    hindsight      0.995       0.989      11      2      E3_S08_n1000 x1.15    NaN             NaN         NaN
+restricted   rel_err_0.99   pooled3   by n-group         LOFO      0.997       0.990      11      3      E3_S08_n1000 x1.15  0.049           0.986         6.0
+restricted   rel_err_0.99   pooled3   by n-group LO-coarse(3)      0.998       0.998      11     10      E3_S08_n1000 x1.15  0.569           0.995         5.0
+restricted   rel_err_0.99   pooled3 by n (exact)    hindsight      0.995       0.988      13      2      E3_S08_n1000 x1.15    NaN             NaN         NaN
+restricted  rel_err_0.999 per-level       global    hindsight      0.964       0.983      24      9 tail_normal_n5000 x1.68    NaN             NaN         NaN
+restricted  rel_err_0.999 per-level       global         LOFO      0.964       0.983      24      9 tail_normal_n5000 x1.68  0.379           0.972         1.0
+restricted  rel_err_0.999 per-level       global LO-coarse(3)      0.976       0.997      19      9 tail_normal_n5000 x1.68  0.961           0.999         2.0
+restricted  rel_err_0.999 per-level   by n-group    hindsight      0.972       0.949      21      2      E3_S08_n1000 x1.08    NaN             NaN         NaN
+restricted  rel_err_0.999 per-level   by n-group         LOFO      0.986       0.957      20      6 tail_normal_n5000 x1.09  0.012           0.953         6.0
+restricted  rel_err_0.999 per-level   by n-group LO-coarse(3)      0.976       0.960      22      9    dim_p100_n5000 x1.20  0.017           0.954         5.0
+restricted  rel_err_0.999 per-level by n (exact)    hindsight      0.971       0.947      22      2      E3_S08_n1000 x1.08    NaN             NaN         NaN
+restricted  rel_err_0.999   pooled3       global    hindsight      0.964       0.983      24      9 tail_normal_n5000 x1.68    NaN             NaN         NaN
+restricted  rel_err_0.999   pooled3       global         LOFO      0.964       0.983      24      9 tail_normal_n5000 x1.68  0.379           0.972         1.0
+restricted  rel_err_0.999   pooled3       global LO-coarse(3)      0.976       0.997      19      9 tail_normal_n5000 x1.68  0.961           0.999         2.0
+restricted  rel_err_0.999   pooled3   by n-group    hindsight      0.972       0.949      21      2      E3_S08_n1000 x1.08    NaN             NaN         NaN
+restricted  rel_err_0.999   pooled3   by n-group         LOFO      0.984       0.953      19      3      E3_S08_n1000 x1.08  0.002           0.947         6.0
+restricted  rel_err_0.999   pooled3   by n-group LO-coarse(3)      0.986       0.962      20      9    dim_p100_n5000 x1.20  0.020           0.957         5.0
+restricted  rel_err_0.999   pooled3 by n (exact)    hindsight      0.971       0.947      22      2      E3_S08_n1000 x1.08    NaN             NaN         NaN
+restricted rel_err_0.9999 per-level       global    hindsight      0.956       0.959      23      5 tail_normal_n5000 x1.91    NaN             NaN         NaN
+restricted rel_err_0.9999 per-level       global         LOFO      0.956       0.959      23      5 tail_normal_n5000 x1.91  0.242           0.958         1.0
+restricted rel_err_0.9999 per-level       global LO-coarse(3)      0.956       0.959      23      5 tail_normal_n5000 x1.91  0.242           0.958         1.0
+restricted rel_err_0.9999 per-level   by n-group    hindsight      0.944       0.931      26      6    dim_p100_n5000 x1.25    NaN             NaN         NaN
+restricted rel_err_0.9999 per-level   by n-group         LOFO      0.978       0.942      18      5    dim_p100_n5000 x1.25  0.005           0.939         4.0
+restricted rel_err_0.9999 per-level   by n-group LO-coarse(3)      0.980       0.943      18      4    dim_p100_n5000 x1.27  0.005           0.941         4.0
+restricted rel_err_0.9999 per-level by n (exact)    hindsight      0.959       0.928      21      0 tail_normal_n5000 x1.04    NaN             NaN         NaN
+restricted rel_err_0.9999   pooled3       global    hindsight      0.956       0.959      23      5 tail_normal_n5000 x1.91    NaN             NaN         NaN
+restricted rel_err_0.9999   pooled3       global         LOFO      0.956       0.959      23      5 tail_normal_n5000 x1.91  0.242           0.958         1.0
+restricted rel_err_0.9999   pooled3       global LO-coarse(3)      0.970       0.976      19      5 tail_normal_n5000 x1.91  0.704           0.988         2.0
+restricted rel_err_0.9999   pooled3   by n-group    hindsight      0.966       0.931      20      0 tail_normal_n5000 x1.04    NaN             NaN         NaN
+restricted rel_err_0.9999   pooled3   by n-group         LOFO      0.981       0.937      18      0 tail_normal_n5000 x1.04  0.001           0.935         6.0
+restricted rel_err_0.9999   pooled3   by n-group LO-coarse(3)      0.987       0.944      18      4    dim_p100_n5000 x1.27  0.006           0.942         5.0
+restricted rel_err_0.9999   pooled3 by n (exact)    hindsight      0.959       0.928      21      0 tail_normal_n5000 x1.04    NaN             NaN         NaN
+restricted    RISE_0.9999 per-level       global    hindsight      0.963       0.962      19      5 tail_normal_n5000 x1.52    NaN             NaN         NaN
+restricted    RISE_0.9999 per-level       global         LOFO      0.963       0.962      19      5 tail_normal_n5000 x1.52  0.100           0.959         1.0
+restricted    RISE_0.9999 per-level       global LO-coarse(3)      0.963       0.962      19      5 tail_normal_n5000 x1.52  0.100           0.959         1.0
+restricted    RISE_0.9999 per-level   by n-group    hindsight      0.947       0.937      24      1    dim_p100_n5000 x1.11    NaN             NaN         NaN
+restricted    RISE_0.9999 per-level   by n-group         LOFO      0.949       0.942      23      1    dim_p100_n5000 x1.11  0.008           0.939         3.0
+restricted    RISE_0.9999 per-level   by n-group LO-coarse(3)      0.952       0.943      21      1    dim_p100_n5000 x1.11  0.010           0.942         3.0
+restricted    RISE_0.9999 per-level by n (exact)    hindsight      0.947       0.936      24      1    dim_p100_n5000 x1.11    NaN             NaN         NaN
+
+-- hindsight picks
+   ('fixed', 'rel_err_0.99', 'per-level', 'global', 'FIX net=20-10-10 l2=0.0001 lr=0.001')
+   ('fixed', 'rel_err_0.99', 'per-level', 'by n-group', 'n<=1000: FIX net=64-64-64 l2=0.0001 lr=0.0001; n=2000: FIX net=128-128-128 l2=0.0001 lr=0.0001; n>=5000: FIX net=5-3-3 l2=0.0 lr=0.003')
+   ('fixed', 'rel_err_0.99', 'per-level', 'by n (exact)', '1000: FIX net=64-64-64 l2=0.0001 lr=0.0001; 10000: FIX net=5-3-3 l2=0.0 lr=0.001; 2000: FIX net=128-128-128 l2=0.0001 lr=0.0001; 500: FIX net=128-128-128 l2=0.0001 lr=0.0001; 5000: FIX net=5-3-3 l2=0.0 lr=0.003')
+   ('fixed', 'rel_err_0.99', 'pooled3', 'global', 'FIX net=64-64-64 l2=0.0001 lr=0.0001')
+   ('fixed', 'rel_err_0.99', 'pooled3', 'by n-group', 'n<=1000: FIX net=64-64-64 l2=0.0001 lr=0.0001; n=2000: FIX net=64-64-64 l2=0.0001 lr=0.0001; n>=5000: FIX net=5-3-3 l2=1e-05 lr=0.001')
+   ('fixed', 'rel_err_0.99', 'pooled3', 'by n (exact)', '1000: FIX net=64-64-64 l2=0.0001 lr=0.0001; 10000: FIX net=5-3-3 l2=0.0 lr=0.001; 2000: FIX net=64-64-64 l2=0.0001 lr=0.0001; 500: FIX net=128-128-128 l2=0.0001 lr=0.0001; 5000: FIX net=5-3-3 l2=1e-05 lr=0.001')
+   ('fixed', 'rel_err_0.999', 'per-level', 'global', 'FIX net=64-64-64 l2=0.0001 lr=0.0001')
+   ('fixed', 'rel_err_0.999', 'per-level', 'by n-group', 'n<=1000: FIX net=64-64-64 l2=0.0001 lr=0.0001; n=2000: FIX net=64-64-64 l2=0.0001 lr=0.0001; n>=5000: FIX net=5-3-3 l2=1e-05 lr=0.001')
+   ('fixed', 'rel_err_0.999', 'per-level', 'by n (exact)', '1000: FIX net=64-64-64 l2=0.0001 lr=0.0001; 10000: FIX net=5-3-3 l2=0.0 lr=0.001; 2000: FIX net=64-64-64 l2=0.0001 lr=0.0001; 500: FIX net=128-128-128 l2=0.0001 lr=0.0001; 5000: FIX net=5-3-3 l2=1e-05 lr=0.001')
+   ('fixed', 'rel_err_0.999', 'pooled3', 'global', 'FIX net=64-64-64 l2=0.0001 lr=0.0001')
+   ('fixed', 'rel_err_0.999', 'pooled3', 'by n-group', 'n<=1000: FIX net=64-64-64 l2=0.0001 lr=0.0001; n=2000: FIX net=64-64-64 l2=0.0001 lr=0.0001; n>=5000: FIX net=5-3-3 l2=1e-05 lr=0.001')
+   ('fixed', 'rel_err_0.999', 'pooled3', 'by n (exact)', '1000: FIX net=64-64-64 l2=0.0001 lr=0.0001; 10000: FIX net=5-3-3 l2=0.0 lr=0.001; 2000: FIX net=64-64-64 l2=0.0001 lr=0.0001; 500: FIX net=128-128-128 l2=0.0001 lr=0.0001; 5000: FIX net=5-3-3 l2=1e-05 lr=0.001')
+   ('fixed', 'rel_err_0.9999', 'per-level', 'global', 'FIX net=64-64-64 l2=0.0001 lr=0.0001')
+   ('fixed', 'rel_err_0.9999', 'per-level', 'by n-group', 'n<=1000: FIX net=64-64-64 l2=0.0001 lr=0.0001; n=2000: FIX net=64-64-64 l2=0.0001 lr=0.0001; n>=5000: FIX net=5-3-3 l2=0.0001 lr=0.001')
+   ('fixed', 'rel_err_0.9999', 'per-level', 'by n (exact)', '1000: FIX net=64-64-64 l2=0.0001 lr=0.0001; 10000: FIX net=5-3-3 l2=0.0001 lr=0.001; 2000: FIX net=64-64-64 l2=0.0001 lr=0.0001; 500: FIX net=64-64-64 l2=0.0001 lr=0.0001; 5000: FIX net=5-3-3 l2=1e-05 lr=0.001')
+   ('fixed', 'rel_err_0.9999', 'pooled3', 'global', 'FIX net=64-64-64 l2=0.0001 lr=0.0001')
+   ('fixed', 'rel_err_0.9999', 'pooled3', 'by n-group', 'n<=1000: FIX net=64-64-64 l2=0.0001 lr=0.0001; n=2000: FIX net=64-64-64 l2=0.0001 lr=0.0001; n>=5000: FIX net=5-3-3 l2=1e-05 lr=0.001')
+   ('fixed', 'rel_err_0.9999', 'pooled3', 'by n (exact)', '1000: FIX net=64-64-64 l2=0.0001 lr=0.0001; 10000: FIX net=5-3-3 l2=0.0 lr=0.001; 2000: FIX net=64-64-64 l2=0.0001 lr=0.0001; 500: FIX net=128-128-128 l2=0.0001 lr=0.0001; 5000: FIX net=5-3-3 l2=1e-05 lr=0.001')
+   ('fixed', 'RISE_0.9999', 'per-level', 'global', 'FIX net=64-64-64 l2=0.0001 lr=0.0001')
+   ('fixed', 'RISE_0.9999', 'per-level', 'by n-group', 'n<=1000: FIX net=64-64-64 l2=0.0001 lr=0.0001; n=2000: FIX net=64-64-64 l2=0.0001 lr=0.0001; n>=5000: FIX net=5-3-3 l2=0.0001 lr=0.001')
+   ('fixed', 'RISE_0.9999', 'per-level', 'by n (exact)', '1000: FIX net=64-64-64 l2=0.0001 lr=0.0001; 10000: FIX net=5-3-3 l2=0.0001 lr=0.001; 2000: FIX net=64-64-64 l2=0.0001 lr=0.0001; 500: FIX net=64-64-64 l2=0.0001 lr=0.0001; 5000: FIX net=5-3-3 l2=0.0001 lr=0.001')
+   ('restricted', 'rel_err_0.99', 'per-level', 'global', 'TUNE net,lr | l2=0.0001')
+   ('restricted', 'rel_err_0.99', 'per-level', 'by n-group', 'n<=1000: TUNE net | l2=0.0001 lr=0.0001; n=2000: TUNE l2,lr | net=128-128-128; n>=5000: TUNE net,l2 | lr=0.001')
+   ('restricted', 'rel_err_0.99', 'per-level', 'by n (exact)', '1000: TUNE net | l2=0.0001 lr=0.0001; 10000: TUNE l2 | net=5-3-3 lr=0.001; 2000: TUNE l2,lr | net=128-128-128; 500: TUNE net,l2 | lr=0.0001; 5000: TUNE net,l2 | lr=0.001')
+   ('restricted', 'rel_err_0.99', 'pooled3', 'global', 'TUNE l2,lr | net=64-64-64')
+   ('restricted', 'rel_err_0.99', 'pooled3', 'by n-group', 'n<=1000: TUNE l2,lr | net=64-64-64; n=2000: TUNE l2,lr | net=64-64-64; n>=5000: TUNE net,lr | l2=0.0001')
+   ('restricted', 'rel_err_0.99', 'pooled3', 'by n (exact)', '1000: TUNE l2,lr | net=64-64-64; 10000: TUNE l2 | net=5-3-3 lr=0.001; 2000: TUNE l2,lr | net=64-64-64; 500: TUNE net | l2=0.0001 lr=0.0001; 5000: TUNE net,lr | l2=0.0001')
+   ('restricted', 'rel_err_0.999', 'per-level', 'global', 'TUNE l2,lr | net=64-64-64')
+   ('restricted', 'rel_err_0.999', 'per-level', 'by n-group', 'n<=1000: TUNE l2,lr | net=64-64-64; n=2000: TUNE l2,lr | net=64-64-64; n>=5000: TUNE net,lr | l2=0.0001')
+   ('restricted', 'rel_err_0.999', 'per-level', 'by n (exact)', '1000: TUNE l2,lr | net=64-64-64; 10000: TUNE l2 | net=5-3-3 lr=0.001; 2000: TUNE l2,lr | net=64-64-64; 500: TUNE net | l2=0.0001 lr=0.0001; 5000: TUNE net,lr | l2=0.0001')
+   ('restricted', 'rel_err_0.999', 'pooled3', 'global', 'TUNE l2,lr | net=64-64-64')
+   ('restricted', 'rel_err_0.999', 'pooled3', 'by n-group', 'n<=1000: TUNE l2,lr | net=64-64-64; n=2000: TUNE l2,lr | net=64-64-64; n>=5000: TUNE net,lr | l2=0.0001')
+   ('restricted', 'rel_err_0.999', 'pooled3', 'by n (exact)', '1000: TUNE l2,lr | net=64-64-64; 10000: TUNE l2 | net=5-3-3 lr=0.001; 2000: TUNE l2,lr | net=64-64-64; 500: TUNE net | l2=0.0001 lr=0.0001; 5000: TUNE net,lr | l2=0.0001')
+   ('restricted', 'rel_err_0.9999', 'per-level', 'global', 'TUNE l2,lr | net=64-64-64')
+   ('restricted', 'rel_err_0.9999', 'per-level', 'by n-group', 'n<=1000: TUNE l2,lr | net=64-64-64; n=2000: TUNE l2,lr | net=64-64-64; n>=5000: TUNE l2,lr | net=5-3-3')
+   ('restricted', 'rel_err_0.9999', 'per-level', 'by n (exact)', '1000: TUNE l2,lr | net=64-64-64; 10000: TUNE l2 | net=5-3-3 lr=0.001; 2000: TUNE l2,lr | net=64-64-64; 500: TUNE net | l2=0.0001 lr=0.0001; 5000: TUNE net,lr | l2=0.0001')
+   ('restricted', 'rel_err_0.9999', 'pooled3', 'global', 'TUNE l2,lr | net=64-64-64')
+   ('restricted', 'rel_err_0.9999', 'pooled3', 'by n-group', 'n<=1000: TUNE l2,lr | net=64-64-64; n=2000: TUNE l2,lr | net=64-64-64; n>=5000: TUNE net,lr | l2=0.0001')
+   ('restricted', 'rel_err_0.9999', 'pooled3', 'by n (exact)', '1000: TUNE l2,lr | net=64-64-64; 10000: TUNE l2 | net=5-3-3 lr=0.001; 2000: TUNE l2,lr | net=64-64-64; 500: TUNE net | l2=0.0001 lr=0.0001; 5000: TUNE net,lr | l2=0.0001')
+   ('restricted', 'RISE_0.9999', 'per-level', 'global', 'TUNE l2,lr | net=64-64-64')
+   ('restricted', 'RISE_0.9999', 'per-level', 'by n-group', 'n<=1000: TUNE l2,lr | net=64-64-64; n=2000: TUNE l2,lr | net=64-64-64; n>=5000: TUNE l2 | net=5-3-3 lr=0.001')
+   ('restricted', 'RISE_0.9999', 'per-level', 'by n (exact)', '1000: TUNE l2,lr | net=64-64-64; 10000: TUNE lr | net=5-3-3 l2=0.0001; 2000: TUNE l2,lr | net=64-64-64; 500: TUNE net | l2=0.0001 lr=0.0001; 5000: TUNE l2 | net=5-3-3 lr=0.001')
+
+-- EQRN rel_err_0.99: top rules by mean ratio (hindsight)
+                         rule  med_ratio  mean_ratio  better  worse                worst
+      TUNE net,lr | l2=0.0001      0.998       0.999       1      1  E3_rho1_n5000 x1.03
+       TUNE net,lr | l2=1e-05      0.998       0.999       2      4  E3_rho1_n5000 x1.05
+         TUNE net,lr | l2=0.0      0.998       1.000       2      4  E3_rho1_n5000 x1.05
+       TUNE net,l2 | lr=0.001      1.002       1.001       8      8 step_p40_n2000 x1.08
+ TUNE net | l2=1e-05 lr=0.001      1.004       1.004       6      8 step_p40_n2000 x1.09
+   TUNE net | l2=0.0 lr=0.001      1.004       1.005       5      9  E3_rho1_n5000 x1.10
+TUNE net | l2=0.0001 lr=0.001      1.005       1.006       3     13 step_p40_n2000 x1.10
+   TUNE all | small nets only      1.004       1.007       0     16 step_p40_n2000 x1.06
+
+-- EQRN rel_err_0.999: top rules by mean ratio (hindsight)
+                                rule  med_ratio  mean_ratio  better  worse                   worst
+           TUNE l2,lr | net=64-64-64      0.964       0.983      24      9 tail_normal_n5000 x1.68
+    TUNE l2 | net=64-64-64 lr=0.0001      0.964       0.983      24      9 tail_normal_n5000 x1.68
+FIX net=64-64-64 l2=0.0001 lr=0.0001      0.967       0.987      22     10 tail_normal_n5000 x1.85
+ FIX net=64-64-64 l2=1e-05 lr=0.0001      0.974       0.989      22     10 tail_normal_n5000 x1.81
+   FIX net=64-64-64 l2=0.0 lr=0.0001      0.968       0.990      20     11 tail_normal_n5000 x1.85
+             TUNE net,l2 | lr=0.0001      0.978       0.992      21     12 tail_normal_n5000 x1.67
+            TUNE all | big nets only      0.978       0.992      21     12 tail_normal_n5000 x1.67
+             TUNE net,lr | l2=0.0001      0.995       0.994       5      1      dim_d6_n5000 x1.03
+
+-- EQRN rel_err_0.9999: top rules by mean ratio (hindsight)
+                                rule  med_ratio  mean_ratio  better  worse                   worst
+           TUNE l2,lr | net=64-64-64      0.956       0.959      23      5 tail_normal_n5000 x1.91
+    TUNE l2 | net=64-64-64 lr=0.0001      0.956       0.959      23      5 tail_normal_n5000 x1.91
+FIX net=64-64-64 l2=0.0001 lr=0.0001      0.965       0.966      20      6 tail_normal_n5000 x2.20
+ FIX net=64-64-64 l2=1e-05 lr=0.0001      0.968       0.967      20      6 tail_normal_n5000 x2.14
+   FIX net=64-64-64 l2=0.0 lr=0.0001      0.971       0.969      18      6 tail_normal_n5000 x2.19
+             TUNE net,l2 | lr=0.0001      0.983       0.976      19      6 tail_normal_n5000 x1.92
+            TUNE all | big nets only      0.983       0.976      19      6 tail_normal_n5000 x1.92
+      TUNE net | l2=0.0001 lr=0.0001      0.979       0.979      21      6 tail_normal_n5000 x2.14
+
+-- EQRN RISE_0.9999: top rules by mean ratio (hindsight)
+                                rule  med_ratio  mean_ratio  better  worse                   worst
+           TUNE l2,lr | net=64-64-64      0.963       0.962      19      5 tail_normal_n5000 x1.52
+    TUNE l2 | net=64-64-64 lr=0.0001      0.963       0.962      19      5 tail_normal_n5000 x1.52
+FIX net=64-64-64 l2=0.0001 lr=0.0001      0.967       0.964      17      5 tail_normal_n5000 x1.69
+ FIX net=64-64-64 l2=1e-05 lr=0.0001      0.974       0.965      20      5 tail_normal_n5000 x1.65
+   FIX net=64-64-64 l2=0.0 lr=0.0001      0.972       0.966      16      5 tail_normal_n5000 x1.68
+     TUNE l2 | net=10-10-10 lr=0.001      0.981       0.972      13      1  ncurve_E3_n10000 x1.05
+ FIX net=10-10-10 l2=0.0001 lr=0.001      0.981       0.978      12      4 tail_normal_n5000 x1.17
+      TUNE net | l2=0.0001 lr=0.0001      0.989       0.979      19      7 tail_normal_n5000 x1.70
+oracle per-setting best fixed, rel_err_0.99: median ratio 0.969
+oracle per-setting best fixed, rel_err_0.999: median ratio 0.942
+oracle per-setting best fixed, rel_err_0.9999: median ratio 0.925
+oracle per-setting best fixed, RISE_0.9999: median ratio 0.926

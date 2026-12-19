@@ -1,4 +1,4 @@
-# Extreme Quantile Regression: A Simulation Study Comparing Classical Extreme Value Models and Machine Learning
+# Extreme Quantile Regression: A Simulation Study of Classical and Machine Learning Extreme Value Models
 
 Code and simulation results of my bachelor thesis at the Seminar for Statistics, ETH Zurich
 (advisor: Dr. Lukas Meier, submitted December 2026).
@@ -29,7 +29,7 @@ of the tail model.
 **Main findings (in our settings).** No method is best everywhere. When the scale of the tail
 is proportional to the threshold, classical models that take the estimated threshold as an
 input (evgam, GPD regression) are most often the most accurate at 0.99 and 0.999. When the tail
-has its own covariate structure and samples are large, gbex is most often best and is the only
+has its own covariate structure and samples are large, gbex is most often best and, by the relative error, is the only
 method within a factor of two of the best in every setting. At 0.9999 the error is dominated by
 the shape, largely through the bias of the GPD approximation for Student-t noise.
 

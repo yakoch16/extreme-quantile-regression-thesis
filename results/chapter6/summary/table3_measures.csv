@@ -1,0 +1,12 @@
+,relative error,relative error,relative error,symmetric relative error,symmetric relative error,symmetric relative error,RISE,RISE,RISE
+level,0.99,0.999,0.9999,0.99,0.999,0.9999,0.99,0.999,0.9999
+method,,,,,,,,,
+Unconditional,2,4,4,2,3,4,2,3,3
+Semi-conditional,3,4,5,3,5,6,3,5,6
+Relative-excess,0,2,6,0,2,7,0,3,5
+GPD regression,2,6,3,2,6,3,3,5,4
+evgam,17,18,9,17,11,4,11,10,5
+gbex,15,14,16,10,16,23,13,20,25
+ERF,6,0,0,12,5,1,15,2,0
+EQRN,0,0,2,0,0,0,0,0,0
+QRF,3,0,3,2,0,0,1,0,0

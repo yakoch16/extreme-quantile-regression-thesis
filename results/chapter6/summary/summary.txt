@@ -1,0 +1,251 @@
+Summary over the 48 settings, main run. Groups: {'location-scale': 31, 'scale': 17}. Levels 0.99, 0.999, 0.9999.
+
+TABLE 1. All 48 settings, relative error: wins, median and largest ratio to the best method
+                 wins              median ratio              largest ratio             
+level            0.99 0.999 0.9999         0.99 0.999 0.9999          0.99 0.999 0.9999
+method                                                                                 
+Unconditional       2     4      4         2.35  2.20   1.89         10.63  9.38   8.94
+Semi-conditional    3     4      5         2.02  2.26   2.13          7.56  8.28  14.46
+Relative-excess     0     2      6         1.92  2.01   1.91          6.25  9.54  19.10
+GPD regression      2     6      3         1.38  1.23   1.20          3.56  2.79   3.28
+evgam              17    18      9         1.16  1.12   1.24          3.98  3.43   3.42
+gbex               15    14     16         1.05  1.08   1.07          1.93  1.59   1.71
+ERF                 6     0      0         1.14  1.34   1.41          2.44  3.02   4.68
+EQRN                0     0      2         1.31  1.35   1.45          3.22  2.60   2.07
+QRF                 3     0      3         1.52  1.94   1.73          4.19  4.30   4.01
+
+Setting of the largest ratio:
+                           setting  ratio
+method    level                          
+EGAM      0.99            L1_n5000   3.98
+          0.999     step_p40_n2000   3.43
+          0.9999    step_p40_n2000   3.42
+EQRN      0.99            L1_n5000   3.22
+          0.999           L1_n5000   2.60
+          0.9999          L1_n1000   2.07
+ERF       0.99    shape_d02_n10000   2.44
+          0.999   shape_d02_n10000   3.02
+          0.9999  gp_frechet_n2000   4.68
+GBEX      0.99            L1_n5000   1.93
+          0.999           L1_n1000   1.59
+          0.9999  gp_frechet_n2000   1.71
+GPD reg.  0.99            L1_n1000   3.56
+          0.999       E3_S08_n5000   2.79
+          0.9999      E3_S08_n5000   3.28
+QRF       0.99           gn1_n5000   4.19
+          0.999           E1_n5000   4.30
+          0.9999  shape_d02_n10000   4.01
+Rel.-exc. 0.99    ncurve_E2_n10000   6.25
+          0.999       E3_S08_n5000   9.54
+          0.9999      E3_S08_n5000  19.10
+Semi-cond 0.99           gn1_n5000   7.56
+          0.999          gn1_n5000   8.28
+          0.9999      E3_S08_n5000  14.46
+Uncond    0.99           gn1_n5000  10.63
+          0.999          gn1_n5000   9.38
+          0.9999      E3_S08_n5000   8.94
+
+Largest ratio, scale models:
+level              0.99  0.999  0.9999
+method                                
+Unconditional     10.63   9.38    8.79
+Semi-conditional   7.56   8.28    9.60
+Relative-excess    3.88   3.07    4.26
+GPD regression     3.56   2.53    1.96
+evgam              3.98   3.43    3.42
+gbex               1.93   1.59    1.71
+ERF                2.41   2.38    4.68
+EQRN               3.22   2.60    2.07
+QRF                4.19   4.27    3.80
+
+Largest ratio, location-scale models:
+level             0.99  0.999  0.9999
+method                               
+Unconditional     5.19   6.07    8.94
+Semi-conditional  4.89   7.85   14.46
+Relative-excess   6.25   9.54   19.10
+GPD regression    2.75   2.79    3.28
+evgam             2.43   2.62    3.32
+gbex              1.37   1.48    1.56
+ERF               2.44   3.02    3.56
+EQRN              2.05   2.28    1.80
+QRF               2.38   4.30    4.01
+
+TABLE 2. Scale models (17) and location-scale models (31)
+                 scale: wins              scale: median ratio              location-scale: wins              location-scale: median ratio             
+level                   0.99 0.999 0.9999                0.99 0.999 0.9999                 0.99 0.999 0.9999                         0.99 0.999 0.9999
+method                                                                                                                                                
+Unconditional              2     2      2                2.80  2.50   2.03                    0     2      2                         2.20  2.06   1.77
+Semi-conditional           0     0      0                2.36  2.40   1.96                    3     4      5                         1.88  2.04   2.16
+Relative-excess            0     2      6                1.42  1.36   1.10                    0     0      0                         2.34  2.88   2.97
+GPD regression             2     2      1                1.11  1.09   1.10                    0     4      2                         1.53  1.40   1.27
+evgam                      8    11      6                1.02  1.00   1.19                    9     7      3                         1.22  1.19   1.27
+gbex                       2     0      2                1.31  1.16   1.11                   13    14     14                         1.02  1.01   1.04
+ERF                        2     0      0                1.35  1.41   1.38                    4     0      0                         1.09  1.32   1.41
+EQRN                       0     0      0                1.35  1.36   1.54                    0     0      2                         1.29  1.31   1.45
+QRF                        1     0      0                2.34  2.43   1.94                    2     0      3                         1.26  1.55   1.64
+
+scale models, n <= 2000 (7 settings): wins and median ratio
+                 wins              median ratio             
+level            0.99 0.999 0.9999         0.99 0.999 0.9999
+method                                                      
+Unconditional       1     1      1         3.29  2.53   1.91
+Semi-conditional    0     0      0         2.71  2.29   1.87
+Relative-excess     0     2      4         1.42  1.16   1.00
+GPD regression      1     1      1         1.38  1.09   1.25
+evgam               1     3      1         1.15  1.19   1.43
+gbex                1     0      0         1.33  1.16   1.14
+ERF                 2     0      0         1.35  1.34   1.37
+EQRN                0     0      0         1.48  1.41   1.61
+QRF                 1     0      0         2.34  1.97   1.55
+
+scale models, n >= 5000 (10 settings): wins and median ratio
+                 wins              median ratio             
+level            0.99 0.999 0.9999         0.99 0.999 0.9999
+method                                                      
+Unconditional       1     1      1         2.58  2.47   2.40
+Semi-conditional    0     0      0         2.22  2.41   2.45
+Relative-excess     0     0      2         1.60  1.44   1.40
+GPD regression      1     1      0         1.06  1.07   1.08
+evgam               7     8      5         1.00  1.00   1.02
+gbex                1     0      2         1.20  1.15   1.07
+ERF                 0     0      0         1.36  1.44   1.40
+EQRN                0     0      0         1.23  1.21   1.20
+QRF                 0     0      0         2.22  2.56   2.03
+
+location-scale models, n <= 2000 (13 settings): wins and median ratio
+                 wins              median ratio             
+level            0.99 0.999 0.9999         0.99 0.999 0.9999
+method                                                      
+Unconditional       0     2      2         1.56  1.41   1.29
+Semi-conditional    2     2      2         1.43  1.48   1.52
+Relative-excess     0     0      0         1.76  1.95   1.88
+GPD regression      0     4      2         1.17  1.12   1.13
+evgam               3     3      1         1.18  1.12   1.24
+gbex                4     2      3         1.02  1.07   1.12
+ERF                 4     0      0         1.08  1.23   1.35
+EQRN                0     0      0         1.19  1.24   1.35
+QRF                 0     0      3         1.16  1.42   1.31
+
+location-scale models, n >= 5000 (18 settings): wins and median ratio
+                 wins              median ratio             
+level            0.99 0.999 0.9999         0.99 0.999 0.9999
+method                                                      
+Unconditional       0     0      0         3.42  2.59   2.11
+Semi-conditional    1     2      3         2.51  2.65   2.46
+Relative-excess     0     0      0         3.58  4.14   4.35
+GPD regression      0     0      0         1.57  1.44   1.30
+evgam               6     4      2         1.30  1.32   1.30
+gbex                9    12     11         1.02  1.00   1.00
+ERF                 0     0      0         1.24  1.35   1.47
+EQRN                0     0      2         1.37  1.44   1.53
+QRF                 2     0      0         1.32  1.90   1.85
+
+Best or not distinguishable from the best (tied or inconclusive), number of settings:
+level             0.99  0.999  0.9999
+method                               
+Unconditional        2      5       7
+Semi-conditional     3      5       9
+Relative-excess      0      2       8
+GPD regression       4      8       6
+evgam               19     21      11
+gbex                22     21      24
+ERF                 10      5       2
+EQRN                 1      6       4
+QRF                  3      1       7
+
+Settings in which every other method is significantly worse than the best: {'0.99': 35, '0.999': 31, '0.9999': 31}
+
+TABLE 3. Wins under the three error measures, all 48 settings
+                 relative error              symmetric relative error              RISE             
+level                      0.99 0.999 0.9999                     0.99 0.999 0.9999 0.99 0.999 0.9999
+method                                                                                              
+Unconditional                 2     4      4                        2     3      4    2     3      3
+Semi-conditional              3     4      5                        3     5      6    3     5      6
+Relative-excess               0     2      6                        0     2      7    0     3      5
+GPD regression                2     6      3                        2     6      3    3     5      4
+evgam                        17    18      9                       17    11      4   11    10      5
+gbex                         15    14     16                       10    16     23   13    20     25
+ERF                           6     0      0                       12     5      1   15     2      0
+EQRN                          0     0      2                        0     0      0    0     0      0
+QRF                           3     0      3                        2     0      0    1     0      0
+
+Same best method as with the relative error, symmetric relative error: {'0.99': 42, '0.999': 35, '0.9999': 34} of 48
+Median ratio to the best, symmetric relative error:
+level             0.99  0.999  0.9999
+method                               
+Unconditional     2.36   2.10    1.76
+Semi-conditional  2.07   2.03    1.86
+Relative-excess   1.93   1.87    1.59
+GPD regression    1.36   1.26    1.32
+evgam             1.21   1.20    1.40
+gbex              1.10   1.06    1.03
+ERF               1.11   1.25    1.36
+EQRN              1.33   1.37    1.63
+QRF               1.48   1.79    2.04
+
+Wins, symmetric relative error, scale models:
+level             0.99  0.999  0.9999
+method                               
+Unconditional        2      2       2
+Semi-conditional     0      0       0
+Relative-excess      0      2       7
+GPD regression       2      5       1
+evgam                8      7       2
+gbex                 2      0       5
+ERF                  2      1       0
+EQRN                 0      0       0
+QRF                  1      0       0
+
+Wins, symmetric relative error, location-scale models:
+level             0.99  0.999  0.9999
+method                               
+Unconditional        0      1       2
+Semi-conditional     3      5       6
+Relative-excess      0      0       0
+GPD regression       0      1       2
+evgam                9      4       2
+gbex                 8     16      18
+ERF                 10      4       1
+EQRN                 0      0       0
+QRF                  1      0       0
+
+Same best method as with the relative error, RISE: {'0.99': 33, '0.999': 36, '0.9999': 32} of 48
+Median ratio to the best, RISE:
+level             0.99  0.999  0.9999
+method                               
+Unconditional     1.90   1.66    1.42
+Semi-conditional  1.77   1.64    1.45
+Relative-excess   1.74   1.73    1.54
+GPD regression    1.31   1.17    1.14
+evgam             1.19   1.14    1.20
+gbex              1.05   1.02    1.00
+ERF               1.07   1.26    1.41
+EQRN              1.28   1.35    1.38
+QRF               1.44   1.83    1.58
+
+Wins, RISE, scale models:
+level             0.99  0.999  0.9999
+method                               
+Unconditional        2      2       2
+Semi-conditional     0      0       0
+Relative-excess      0      3       5
+GPD regression       3      3       1
+evgam                3      5       2
+gbex                 5      4       7
+ERF                  4      0       0
+EQRN                 0      0       0
+QRF                  0      0       0
+
+Wins, RISE, location-scale models:
+level             0.99  0.999  0.9999
+method                               
+Unconditional        0      1       1
+Semi-conditional     3      5       6
+Relative-excess      0      0       0
+GPD regression       0      2       3
+evgam                8      5       3
+gbex                 8     16      18
+ERF                 11      2       0
+EQRN                 0      0       0
+QRF                  1      0       0
