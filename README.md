@@ -114,6 +114,7 @@ for f in results/*/raw.tar.gz; do tar xzf "$f" -C "$(dirname "$f")"; done
 | `17_threshold_input.py` | `results/chapter6/threshold_input/` | Sec. 6.9 |
 | `18_threshold_cost.py` (needs `pred/`) | `results/chapter6/threshold_cost/` | Sec. 6.10 |
 | `19_scale_shape.py` (needs `pred/`) | `results/chapter6/scale_shape/` | Sec. 6.11 |
+| `25_erf_penalty.py` (needs `pred/` and `cand/`) | `results/chapter6/scale_shape/erf_penalty.txt` | shape of ERF by selected penalty (Sec. 6.11, Appendix C.9) |
 | `20_shape_example.py` | `results/chapter6/thesis_figures/ch6_shape_example.pdf` | GPD approximation bias (Sec. 6.11) |
 | `21_tuning.py` (needs `cand/`) | `results/chapter6/tuning/` | Sec. 6.12 |
 | `checks/fixed_config_check/build.py`, then `analyse.py` | `checks/fixed_config_check/*_log.txt` | independent check of the tuning (Sec. 6.12, Appendix C) |
@@ -137,8 +138,8 @@ the tests).
 The saved predictions at the test points (`pred/`) and the tuning candidates (`cand/`), about
 7 GB together, are not in this repository. The predictions are needed by `08_delta_check.py`,
 `09_chapter6.py` without `--skip-budget`, `11_symmetric_error.py`, `18_threshold_cost.py`,
-`19_scale_shape.py` and the `--recompute` option of `22_summary.py`; the candidates by
-`21_tuning.py` and by the tuning-regret part of `07_thesis_analysis.py` (`regret_*.csv` and the
+`19_scale_shape.py`, `25_erf_penalty.py` and the `--recompute` option of `22_summary.py`; the
+candidates by `21_tuning.py`, `25_erf_penalty.py` and by the tuning-regret part of `07_thesis_analysis.py` (`regret_*.csv` and the
 Study A section of `report.md`; rerunning 07 without `cand/` leaves the shipped files in place).
 The tables these scripts produced are included. Predictions and candidates are available on
 request.
