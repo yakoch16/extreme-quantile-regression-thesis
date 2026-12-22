@@ -798,11 +798,11 @@ PAPER_VALUES = [   # (paper, setting, method, published value); baseline = Semi-
     ("pe", "base_n5000", "Semi-cond", 5.65), ("pe", "base_n5000", "GBEX", 4.0), ("pe", "base_n5000", "EQRN", 2.6),
     ("pe", "pe2_n5000", "Semi-cond", 19), ("pe", "pe2_n5000", "GBEX", 8.7), ("pe", "pe2_n5000", "EQRN", 6.9),
     ("pe", "pe3_n5000", "Semi-cond", 16), ("pe", "pe3_n5000", "GBEX", 12.8), ("pe", "pe3_n5000", "EQRN", 8.4),
-    ("vel", "step_p40_n2000", "Uncond", 5.0), ("vel", "step_p40_n2000", "GBEX", 3.3), ("vel", "step_p40_n2000", "QRF", 6.2),
+    ("vel", "step_p40_n2000", "Uncond", 5.6), ("vel", "step_p40_n2000", "GBEX", 3.3), ("vel", "step_p40_n2000", "QRF", 6.2),
     ("vel", "base_n5000", "Uncond", 8.7), ("vel", "base_n5000", "GBEX", 5.6), ("vel", "base_n5000", "QRF", 9.6),
     ("gn1", "step_p10_n2000", "Semi-cond", 3.7), ("gn1", "step_p10_n2000", "GBEX", 2.38),
     ("gn1", "step_p10_n2000", "ERF", 2.35), ("gn1", "step_p10_n2000", "QRF", 4.85),
-    ("gnD", "gn1_n5000", "Semi-cond", 13.3), ("gnD", "gn1_n5000", "GBEX", 6.5), ("gnD", "gn1_n5000", "ERF", 5.7),
+    ("gnD", "gn1_n5000", "Semi-cond", 13.3), ("gnD", "gn1_n5000", "GBEX", 6.5), ("gnD", "gn1_n5000", "ERF", 6.3),
     ("gnD", "gn1_n5000", "QRF", 12.8),
     ("gnD", "gn2_n5000", "Semi-cond", 8.0), ("gnD", "gn2_n5000", "GBEX", 6.3), ("gnD", "gn2_n5000", "ERF", 6.8),
     ("gnD", "gn2_n5000", "QRF", 12.3),
@@ -810,7 +810,7 @@ PAPER_VALUES = [   # (paper, setting, method, published value); baseline = Semi-
     ("gnD", "gn3_n5000", "QRF", 5.4),
 ]
 PAPER_VALUES += [
-    ("pe", "base_n5000", "EGAM", 9), ("pe", "pe2_n5000", "EGAM", 21), ("pe", "pe3_n5000", "EGAM", NAN),
+    ("pe", "base_n5000", "EGAM", 9), ("pe", "pe2_n5000", "EGAM", 21), ("pe", "pe3_n5000", "EGAM", 25),
     ("gn1", "step_p10_n2000", "EGAM", 2.95),
     ("pe", "base_n5000", "EGAM s-xi", 9), ("pe", "pe2_n5000", "EGAM s-xi", 21),
     ("gn1", "step_p10_n2000", "EGAM s-xi", 2.95),

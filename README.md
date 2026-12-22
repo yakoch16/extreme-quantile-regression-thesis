@@ -87,9 +87,11 @@ a run can be split across machines and restarted. The thesis uses these runs:
 All runs also used `--workers auto --save-pred all`. The options and settings of each run are
 stored in `results/<run>/config.json` and in the folder names of its `raw/` results. The runner
 defines 57 settings; the thesis reports 48 of them. The settings `R1`, `R2`, `E4` and the shape
-settings with δ = 0.01 (`shape_d001_*`) were run but are not reported, because they repeat the
-findings of other sections. Method names on the command line: `uncond`, `semicond`, `relexc`,
-`gpdreg` (GPD regression), `egam` (evgam), `gbex`, `erf`, `eqrn`, `qrf`.
+settings with δ = 0.01 (`shape_d001_*`) were run but are not reported, because they largely
+repeat the findings of other sections and Chapter 6 is already long (Section 5.1). One result
+differs: ERF is the most accurate method at τ = 0.999 in `R1_n1000` and `R2_n5000`. Method names
+on the command line: `uncond`, `semicond`, `relexc`, `gpdreg` (GPD regression), `egam` (evgam),
+`gbex`, `erf`, `eqrn`, `qrf`.
 
 ### 2. Analysis and figures
 
